@@ -5,6 +5,9 @@ export const metadata: Metadata = {
   title: 'Travel Journal & Field Notes',
   description:
     'Read reflections, field dispatches, and packing philosophies from High Trip Holidays curators.',
+  alternates: {
+    canonical: '/blog',
+  },
 };
 
 export default function BlogPage() {

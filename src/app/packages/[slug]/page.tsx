@@ -29,9 +29,13 @@ export async function generateMetadata({
   return {
     title: `${pkg.title} | High Trip Holidays`,
     description: pkg.overview,
+    alternates: {
+      canonical: `/packages/${slug}`,
+    },
     openGraph: {
       title: `${pkg.title} · High Trip Holidays`,
       description: pkg.tagline,
+      url: `/packages/${slug}`,
       images: [{ url: pkg.heroImage }],
     },
   };

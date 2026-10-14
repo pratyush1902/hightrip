@@ -52,6 +52,20 @@ export const metadata: Metadata = {
   ],
   authors: [{ name: 'High Trip Holidays Private Limited' }],
   metadataBase: new URL('https://hightripholidays.in'),
+  alternates: {
+    canonical: '/',
+  },
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      'max-video-preview': -1,
+      'max-image-preview': 'large',
+      'max-snippet': -1,
+    },
+  },
   openGraph: {
     title: 'High Trip Holidays | A window to somewhere extraordinary',
     description:

@@ -7,6 +7,9 @@ export const metadata: Metadata = {
   title: 'Contact Concierge & Plan a Journey',
   description:
     'Connect with High Trip Holidays. Speak directly with our destination coordinators via phone, WhatsApp, or request a custom travel consultation.',
+  alternates: {
+    canonical: '/contact',
+  },
 };
 
 export default function ContactPage() {

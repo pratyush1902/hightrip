@@ -38,9 +38,13 @@ export async function generateMetadata({
   return {
     title: `${dest.name} Holidays (${dest.airportCode}) | High Trip Holidays`,
     description: dest.overview,
+    alternates: {
+      canonical: `/destinations/${slug}`,
+    },
     openGraph: {
       title: `${dest.name} · High Trip Holidays`,
       description: dest.tagline,
+      url: `/destinations/${slug}`,
       images: [{ url: dest.heroImage }],
     },
   };

@@ -23,9 +23,13 @@ export async function generateMetadata({
   return {
     title: `${story.title} | High Trip Journal`,
     description: story.excerpt,
+    alternates: {
+      canonical: `/blog/${slug}`,
+    },
     openGraph: {
       title: story.title,
       description: story.excerpt,
+      url: `/blog/${slug}`,
       images: [{ url: story.coverImage }],
     },
   };

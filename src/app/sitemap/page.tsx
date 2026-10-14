@@ -9,6 +9,9 @@ import { availableExperiences } from '@/data/experiences';
 export const metadata: Metadata = {
   title: 'Sitemap & Directory',
   description: 'Complete visual sitemap and index of all destinations, curated packages, fixed group departures, and journal stories at High Trip Holidays.',
+  alternates: {
+    canonical: '/sitemap',
+  },
 };
 
 export default function VisualSitemapPage() {

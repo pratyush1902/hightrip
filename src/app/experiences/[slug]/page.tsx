@@ -27,9 +27,13 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   return {
     title: `${exp.name}: a dark-tourism Experience | High Trip Holidays`,
     description: `${exp.oneLine} Curated with dignity, scholarship, and quiet contemplation by High Trip Holidays.`,
+    alternates: {
+      canonical: `/experiences/${slug}`,
+    },
     openGraph: {
       title: `${exp.name} | High Trip Holidays`,
       description: exp.oneLine,
+      url: `/experiences/${slug}`,
       images: [{ url: exp.heroImage }],
     },
   };

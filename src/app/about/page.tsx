@@ -15,6 +15,9 @@ export const metadata: Metadata = {
   title: 'About Our Craft & Philosophy',
   description:
     'Learn about High Trip Holidays, our window-seat travel philosophy, transparent pricing standards, and founder story.',
+  alternates: {
+    canonical: '/about',
+  },
 };
 
 export default function AboutPage() {

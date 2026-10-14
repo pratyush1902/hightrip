@@ -6,6 +6,9 @@ export const metadata: Metadata = {
   title: 'Holidays & Packages',
   description:
     'Explore curated travel packages by High Trip Holidays. Transparent prices, guaranteed validity dates, and inspected luxury accommodations.',
+  alternates: {
+    canonical: '/packages',
+  },
 };
 
 export default function PackagesPage() {

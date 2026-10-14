@@ -1,4 +1,14 @@
+import type { Metadata } from 'next';
 import { ExperiencesTheme } from './ExperiencesTheme';
+
+export const metadata: Metadata = {
+  title: 'Dark Tourism & Historical Remembrance Trails',
+  description:
+    'Walk places with a past. Respectful, ethical dark-tourism experiences and historical remembrance trails in India and Southeast Asia curated by High Trip Holidays.',
+  alternates: {
+    canonical: '/experiences',
+  },
+};
 
 export default function ExperiencesLayout({
   children,
