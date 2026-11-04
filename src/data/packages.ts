@@ -1180,7 +1180,7 @@ export const travelPackages: TravelPackage[] = [
     ],
     exclusions: [
       'International flight tickets',
-      'Indonesia Visa on Arrival (approx. 500,000 IDR / ₹2,700)',
+      'Indonesia Visa on Arrival (approx. 500,000 IDR)',
       'Bali Tourist Tax (150,000 IDR)',
       'Personal expenses, tips and optional activities',
     ],
@@ -12648,7 +12648,7 @@ export const travelPackages: TravelPackage[] = [
       'Travel insurance'
     ],
     hotelStandard: 'Hotel SR Castle (Port Blair), Haywizz Havelock Resort, Pearl Park Beach Resort & SPA (Neil)',
-    groupSize: 'Fixed Group Departure (Triple: ₹29,000* | Double: ₹31,000* | Single: ₹42,000*)',
+    groupSize: 'Fixed Group Departure · Inquire for Room Sharing Options',
     featured: true,
     cardFeatures: [
       '5N Port Blair, Havelock & Neil Island',
@@ -12779,12 +12779,12 @@ export const travelPackages: TravelPackage[] = [
       'Airfare or Train tickets to and from Cochin',
       'Entry tickets to Eravikulam National Park, Periyar boat safari, and museums',
       'Personal expenses, laundry, telephone calls, and room service',
-      'Extra kilometers beyond agreed itinerary limits (Sedan extra KM @ ₹16/km)',
+      'Extra kilometers beyond agreed itinerary limits',
       'Peak season surcharge during blackout dates (15-21 Oct, 1-18 Nov, 20 Dec - 10 Jan)',
-      '5% GST and optional vehicle upgrades (Innova upgrade available at ₹6,000 - ₹7,500)'
+      '5% GST and optional vehicle upgrades (Innova upgrade available on request)'
     ],
     hotelStandard: '3-Star Basic to 4-Star Premium (Green Cove / Amuse Vista / Winternote / Amber Dale)',
-    groupSize: 'Private FIT Tour (2 Pax: ₹21,700* | 4 Pax: ₹17,075* | 3N from ₹17,450*)',
+    groupSize: 'Private FIT Tour · Custom Group Options',
     featured: true,
     cardFeatures: [
       '3N to 6N Custom Munnar & Alleppey Circuit',
@@ -12942,7 +12942,7 @@ export const travelPackages: TravelPackage[] = [
       '5% GST'
     ],
     hotelStandard: 'Hotel Fort Queen (Cochin), Green Cove (Munnar), The Patio (Thekkady), Royal River Houseboat (Alleppey)',
-    groupSize: 'Fixed Group Departure (2 Pax: ₹21,700* | 4 Pax: ₹17,075* | Extra Bed: ₹8,800*)',
+    groupSize: 'Fixed Group Departure · Multi-sharing Available',
     featured: true,
     cardFeatures: [
       '1N Cochin, 2N Munnar, 1N Thekkady & 1N Alleppey',
@@ -13048,12 +13048,12 @@ export const travelPackages: TravelPackage[] = [
     exclusions: [
       'Airfare or Train tickets to and from Cochin',
       'Entry fees for national parks, museums, and boat rides',
-      'Sedan extra kilometers beyond 500 KM (charged at ₹16/km)',
+      'Sedan extra kilometers beyond 500 KM',
       'Peak season surcharge during blackout dates (15-21 Oct, 1-18 Nov, 20 Dec - 10 Jan)',
       '5% GST and personal expenses'
     ],
     hotelStandard: 'Green Cove / Cloud Castle Resort & Spa / Winternote / Amber Dale Luxury Resort',
-    groupSize: 'Couple / Honeymoon FIT (2 Pax: ₹17,450* CP | ₹18,450* MAP)',
+    groupSize: 'Couple / Honeymoon FIT · CP & MAP Plans Available',
     featured: true,
     cardFeatures: [
       'Complimentary Cake, Candlelight Dinner & Flowers',
@@ -13268,7 +13268,7 @@ export const travelPackages: TravelPackage[] = [
       '5% GST'
     ],
     hotelStandard: 'Mud House / Homestay / Hotel on Sharing Basis (Triple / Double)',
-    groupSize: 'Fixed Group Departure · Age 18–35 Yrs (Triple: ₹21,800* | Double: ₹23,800*)',
+    groupSize: 'Fixed Group Departure · Age 18–35 Yrs (Triple & Double Sharing Available)',
     featured: true,
     cardFeatures: [
       'Delhi-Shimla Volvo & Mountain Taxi/Tempo',
@@ -13302,7 +13302,7 @@ export const travelPackages: TravelPackage[] = [
     ],
     overview: 'Experience the magic of Paradise on Earth this winter with our Kashmir FIT Winter Packages (travel window valid from 01 Oct 2026 to 28 Feb 2027). Tailor your journey across flexible 4N/5D, 5N/6D, 6N/7D, or 7N/8D itineraries covering the Mughal gardens of Srinagar, snow-blanketed ski slopes of Gulmarg, Lidder river pine valleys of Pahalgam, and the glacier panoramas of Sonmarg. Rates include private chauffeured AC vehicle (Etios / Dzire / Similar), MAP meal plan (Breakfast & Dinner), stay in traditional cedarwood Dal Lake houseboats, and a complimentary 40-minute Shikara ride.',
     highlights: [
-      'Flexible durations: 4N/5D (from ₹16,250*), 5N/6D (from ₹18,250*), 6N/7D (from ₹22,550*), 7N/8D (from ₹25,050*)',
+      'Flexible durations: 4N/5D, 5N/6D, 6N/7D, and 7N/8D available on request',
       'Overnight stay in a heritage hand-carved cedarwood Houseboat on Dal Lake (MAP Plan)',
       'Complimentary 40-minute Shikara boat ride across Dal Lake and floating markets',
       'Gulmarg day trip: Famous ski slopes, Kongdori, and optional Apharwat Peak Gondola',
@@ -13396,14 +13396,14 @@ export const travelPackages: TravelPackage[] = [
     ],
     exclusions: [
       'Airfare to and from Srinagar',
-      'Union Taxi at Pahalgam for Betaab Valley, Aru Valley & Chandanwari (approx ₹2,800 per cab)',
-      'Gulmarg Gondola tickets (approx ₹2,000 per person for both phases) & guide fees',
+      'Union Taxi at Pahalgam for Betaab Valley, Aru Valley & Chandanwari (direct local payment)',
+      'Gulmarg Gondola tickets & guide fees',
       'Snow jeep at Tangmarg in case of heavy snowfall and road blockages',
       'Pony charges at Baisaran / Thajwas Glacier & Zero Point union taxi in Sonmarg',
       'Room heater charges (payable directly if needed), 5% GST, and personal expenses'
     ],
     hotelStandard: 'D Shamoon (Srinagar), Green Top Resort (Pahalgam), Green Park (Gulmarg), Kotroo Palace Houseboat',
-    groupSize: 'Private FIT Tour (4N from ₹16,250* | 5N from ₹18,250* | 4 Pax from ₹13,000*)',
+    groupSize: 'Private FIT Tour · Flexible Durations',
     featured: true,
     cardFeatures: [
       '4N to 7N Custom Valley & Snow Circuit',
@@ -13559,7 +13559,7 @@ export const travelPackages: TravelPackage[] = [
       'Personal expenses, room heaters, tips, and 5% GST'
     ],
     hotelStandard: '3* D Shamoon (Srinagar) + Kotroo Palace Deluxe Houseboat',
-    groupSize: 'Fixed Group Departure (2 Pax: ₹18,250* | 4 Pax: ₹14,575*)',
+    groupSize: 'Fixed Group Departure · Twin & Quad Sharing Available',
     featured: true,
     cardFeatures: [
       '5 Nights Srinagar, Gulmarg & Pahalgam',
@@ -13593,7 +13593,7 @@ export const travelPackages: TravelPackage[] = [
     ],
     overview: 'Discover the untamed beauty of Meghalaya with our customizable private FIT packages. Choose between the essential 4N/5D or extended 5N/6D itinerary exploring serene Umiam Lake, Scotland of the East (Shillong), thunderous Nohkalikai Falls and Mawsmai limestone cave in Cherrapunji, the bio-engineered Double Decker Living Root Bridge, the glass-clear waters of the Umngot River at Dawki and Shnongpdeng, and the stunning two-tier Phe Phe Waterfall. Private dedicated transport and daily breakfast included.',
     highlights: [
-      'Flexible itineraries: 4N/5D (from ₹24,950*) & 5N/6D (from ₹29,750*)',
+      'Flexible itineraries: 4N/5D & 5N/6D available on request',
       'Trek to the iconic Double Decker Living Root Bridge in Nongriat & Lyngksiar Waterfalls',
       'Boating along the crystal transparent waters of Umngot River at Dawki & Shnongpdeng',
       'Nohkalikai Falls (India’s tallest plunge), Seven Sisters Falls & Mawsmai Caves',
@@ -13683,7 +13683,7 @@ export const travelPackages: TravelPackage[] = [
       '5% GST'
     ],
     hotelStandard: 'Boutique Resorts & Hotels (Betel Nut Resort Dawki Deluxe Room, Shillong & Sohra)',
-    groupSize: 'Private FIT (2 Pax: ₹24,950* | 4 Pax: ₹21,180* | 6 Pax: ₹19,200*)',
+    groupSize: 'Private FIT · Custom Group Size',
     featured: true,
     cardFeatures: [
       '4N/5D & 5N/6D Shillong & Cherrapunji',
@@ -13856,7 +13856,7 @@ export const travelPackages: TravelPackage[] = [
       '5% GST'
     ],
     hotelStandard: 'Ramson Stay Inn (Shillong), Valley View Homestay (Cherrapunji), Marvel’s Camps (Dawki)',
-    groupSize: 'Fixed Group Departure (5N: Triple ₹19,900* | Double ₹21,900* | 6N Kaziranga from ₹25,500*)',
+    groupSize: 'Fixed Group Departure · Inquire for Room Sharing Options',
     featured: true,
     cardFeatures: [
       '5N/6D Shillong, Cherrapunji & Dawki Camping',

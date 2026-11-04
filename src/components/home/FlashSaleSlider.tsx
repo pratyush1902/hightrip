@@ -481,7 +481,7 @@ export function FlashSaleSlider() {
         <div className="mt-12 pt-8 border-t border-[#261414] flex flex-wrap items-center justify-between gap-4 text-xs font-mono text-stone-400">
           <div className="flex items-center gap-2">
             <ShieldCheck className="w-4 h-4 text-red-400" />
-            <span>Guaranteed published rates · No hidden surcharges</span>
+            <span>Guaranteed transparent quotes · No hidden surcharges</span>
           </div>
           <div className="flex items-center gap-2">
             <Users className="w-4 h-4 text-red-400" />

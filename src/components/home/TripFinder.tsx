@@ -72,7 +72,7 @@ export function TripFinder() {
               </h3>
             </div>
             <p className="text-xs font-mono text-muted-stone">
-              Every price published carries today’s valid dates.
+              Every curated journey carries verified departure dates.
             </p>
           </div>
 

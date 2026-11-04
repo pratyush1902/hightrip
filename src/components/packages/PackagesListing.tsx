@@ -18,6 +18,7 @@ import { destinations } from '@/data/destinations';
 import { InquiryModal } from '@/components/common/InquiryModal';
 import { StaggerReveal } from '@/components/animation/StaggerReveal';
 import { PackageCard } from '@/components/packages/PackageCard';
+import { SHOW_PRICES } from '@/utils/pricing';
 
 export function PackagesListing() {
   const searchParams = useSearchParams();
@@ -174,8 +175,12 @@ export function PackagesListing() {
               className="w-full px-3.5 py-2.5 rounded-xl bg-obsidian border border-obsidian-border text-xs text-sand font-mono focus:outline-none focus:ring-1 focus:ring-bronze"
             >
               <option value="featured">Featured First</option>
-              <option value="price-asc">Price: Low to High</option>
-              <option value="price-desc">Price: High to Low</option>
+              {SHOW_PRICES && (
+                <>
+                  <option value="price-asc">Price: Low to High</option>
+                  <option value="price-desc">Price: High to Low</option>
+                </>
+              )}
               <option value="duration">Longest Duration</option>
             </select>
           </div>

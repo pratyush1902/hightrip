@@ -25,8 +25,6 @@ export function PackageInquiryCard({ pkg }: PackageInquiryCardProps) {
   const [isSuccess, setIsSuccess] = useState(false);
   const [waLink, setWaLink] = useState('');
 
-  const totalPrice = pkg.priceINR * guests;
-
   const validate = () => {
     const errs: Record<string, string> = {};
     if (!name.trim()) errs.name = 'Full name required';
@@ -41,8 +39,8 @@ export function PackageInquiryCard({ pkg }: PackageInquiryCardProps) {
       '',
       `• *Package:* ${pkg.title}`,
       `• *Duration:* ${pkg.durationDays} Days / ${pkg.durationNights} Nights`,
-      `• *Rate:* ₹${pkg.priceINR.toLocaleString('en-IN')} / person`,
-      `• *Estimated Total:* ₹${totalPrice.toLocaleString('en-IN')} (${guests} Travelers)`,
+      `• *Rate:* Price On Request`,
+      `• *Estimated Quote:* Bespoke Quote On Request (${guests} Travelers)`,
       targetDate ? `• *Estimated Travel Month/Date:* ${targetDate}` : '• *Travel Dates:* Flexible',
       '',
       `• *Traveler Name:* ${name.trim()}`,

@@ -10,9 +10,9 @@ interface FaqItem {
 
 const faqs: FaqItem[] = [
   {
-    question: 'What does “Every price carries its date” mean?',
+    question: 'How are your bespoke tour quotes and departure dates guaranteed?',
     answer:
-      'Unlike platforms that advertise low “starting from” rates only valid on obscure off-season weekdays, every High Trip Holidays package states the exact calendar day it was published and the final day it is guaranteed to. If you inquire within that window, that price is honoured with zero arbitrary surcharges.',
+      'Unlike platforms that advertise low teaser rates only valid on obscure off-season weekdays, every High Trip Holidays package provides transparent, customized quotes tied to verified seasonal availability. When you inquire for your chosen dates, your customized quote is honoured with zero hidden surcharges.',
   },
   {
     question: 'How does your 24/7 dedicated private concierge service work?',
