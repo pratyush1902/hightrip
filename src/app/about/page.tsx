@@ -139,8 +139,8 @@ export default function AboutPage() {
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
             {[
               {
-                title: 'Transparent Bespoke Quotes',
-                desc: 'We never publish misleading teaser rates with unfulfillable conditions. Each package is tailored with verified seasonal date windows.',
+                title: 'Every Price Carries Its Date',
+                desc: 'We never publish misleading “starting from” rates with unfulfillable conditions. Each package displays the valid date window.',
               },
               {
                 title: 'Hand-Inspected Stays',

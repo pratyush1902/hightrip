@@ -64,7 +64,7 @@ export function RelatedPackages({ currentSlug }: RelatedPackagesProps) {
               </h4>
               <div className="pt-2 flex items-baseline justify-between text-xs font-mono">
                 <span className="text-sand font-bold">
-                  Price On Request
+                  Starting from ₹{pkg.priceINR.toLocaleString('en-IN')}{pkg.hasStarMark ? '*' : ''}
                 </span>
                 <span className="text-bronze text-[10px] uppercase font-semibold">
                   View Journey →

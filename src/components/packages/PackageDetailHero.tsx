@@ -74,17 +74,22 @@ export function PackageDetailHero({ pkg }: PackageDetailHeroProps) {
         <div className="mt-8 flex flex-wrap items-baseline gap-4 pt-5 border-t border-white/15">
           <div>
             <span className="text-[11px] font-mono uppercase tracking-wider text-stone-400 block font-medium mb-1">
-              Bespoke Pricing
+              Starting from
             </span>
             <div className="flex items-baseline gap-2">
               <span className="text-3xl sm:text-4xl font-serif font-bold text-white drop-shadow-md">
-                Price On Request
+                ₹{pkg.priceINR.toLocaleString('en-IN')}{pkg.hasStarMark ? '*' : ''}
               </span>
+              {pkg.originalPriceINR && (
+                <span className="ml-2 text-base font-mono text-stone-400 line-through">
+                  ₹{pkg.originalPriceINR.toLocaleString('en-IN')}
+                </span>
+              )}
             </div>
           </div>
 
           <div className="text-xs font-mono text-[#e0a66d] bg-black/70 backdrop-blur-md px-4 py-2 rounded-xl border border-[#c48c58]/40 shadow-lg">
-            Custom Tailored · Guaranteed Best Rates
+            All taxes included · Transparent pricing
           </div>
         </div>
       </div>

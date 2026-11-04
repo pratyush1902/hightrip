@@ -25,6 +25,8 @@ export function PackageInquiryCard({ pkg }: PackageInquiryCardProps) {
   const [isSuccess, setIsSuccess] = useState(false);
   const [waLink, setWaLink] = useState('');
 
+  const totalPrice = pkg.priceINR * guests;
+
   const validate = () => {
     const errs: Record<string, string> = {};
     if (!name.trim()) errs.name = 'Full name required';
@@ -39,8 +41,8 @@ export function PackageInquiryCard({ pkg }: PackageInquiryCardProps) {
       '',
       `• *Package:* ${pkg.title}`,
       `• *Duration:* ${pkg.durationDays} Days / ${pkg.durationNights} Nights`,
-      `• *Rate:* Price On Request`,
-      `• *Estimated Quote:* Bespoke Quote On Request (${guests} Travelers)`,
+      `• *Rate:* ₹${pkg.priceINR.toLocaleString('en-IN')} / person`,
+      `• *Estimated Total:* ₹${totalPrice.toLocaleString('en-IN')} (${guests} Travelers)`,
       targetDate ? `• *Estimated Travel Month/Date:* ${targetDate}` : '• *Travel Dates:* Flexible',
       '',
       `• *Traveler Name:* ${name.trim()}`,
@@ -72,15 +74,16 @@ export function PackageInquiryCard({ pkg }: PackageInquiryCardProps) {
       {/* Price Block */}
       <div className="pb-4 border-b border-obsidian-border">
         <span className="text-[11px] font-mono uppercase tracking-wider text-muted-stone block">
-          Bespoke Pricing
+          Starting from
         </span>
         <div className="flex items-baseline gap-2 mt-1">
           <span className="text-3xl font-serif font-bold text-parchment">
-            Price On Request
+            ₹{pkg.priceINR.toLocaleString('en-IN')}{pkg.hasStarMark ? '*' : ''}
           </span>
+          <span className="text-xs text-muted-foreground font-mono">/ person</span>
         </div>
         <p className="text-[11px] font-mono text-bronze-light mt-1">
-          Customized itineraries · Instant quote via WhatsApp
+          All local taxes included · Transparent published price
         </p>
       </div>
 
@@ -168,9 +171,9 @@ export function PackageInquiryCard({ pkg }: PackageInquiryCardProps) {
 
           {/* Total Price preview */}
           <div className="p-3 rounded-lg bg-obsidian border border-obsidian-border flex items-center justify-between text-xs font-mono">
-            <span className="text-muted-foreground">Estimated Quote ({guests} Guests):</span>
-            <span className="text-xs font-bold text-bronze-light">
-              Bespoke Quote On Request
+            <span className="text-muted-foreground">Estimated Total ({guests} Guests):</span>
+            <span className="text-sm font-bold text-bronze-light">
+              ₹{totalPrice.toLocaleString('en-IN')}
             </span>
           </div>
 
