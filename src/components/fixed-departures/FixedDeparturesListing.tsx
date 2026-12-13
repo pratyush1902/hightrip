@@ -16,7 +16,8 @@ import { travelPackages } from '@/data/packages';
 import { InquiryModal } from '@/components/common/InquiryModal';
 import { shouldShowPackagePrice, formatPriceDisplay } from '@/utils/pricing';
 
-const fixedDeparturePackages = travelPackages.filter(p => p.type === 'fixed-departure');
+// Order fixed departures newest-added-first so recent launches appear at the top.
+const fixedDeparturePackages = [...travelPackages].reverse().filter(p => p.type === 'fixed-departure');
 const showFixedDeparturePrices = shouldShowPackagePrice('fixed-departure');
 const minFixedDeparturePrice = Math.min(...fixedDeparturePackages.map(p => p.priceINR));
 

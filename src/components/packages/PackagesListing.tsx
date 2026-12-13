@@ -33,6 +33,11 @@ export function PackagesListing() {
   const [sortBy, setSortBy] = useState<'featured' | 'price-asc' | 'price-desc' | 'duration'>('featured');
   const [inquiryPackage, setInquiryPackage] = useState<string | null>(null);
 
+  const packageIndexMap = useMemo(
+    () => new Map(travelPackages.map((pkg, idx) => [pkg.slug, idx])),
+    []
+  );
+
   // Dynamically filter destination options according to active type tab
   const availableDestinations = useMemo(() => {
     if (typeFilter === 'all') return destinations;
@@ -84,9 +89,12 @@ export function PackagesListing() {
         if (sortBy === 'price-asc') return a.priceINR - b.priceINR;
         if (sortBy === 'price-desc') return b.priceINR - a.priceINR;
         if (sortBy === 'duration') return b.durationDays - a.durationDays;
+        if (typeFilter === 'fixed-departure') {
+          return (packageIndexMap.get(b.slug) ?? 0) - (packageIndexMap.get(a.slug) ?? 0);
+        }
         return (b.featured ? 1 : 0) - (a.featured ? 1 : 0);
       });
-  }, [typeFilter, destinationFilter, styleFilter, searchQuery, sortBy]);
+  }, [typeFilter, destinationFilter, styleFilter, searchQuery, sortBy, packageIndexMap]);
 
   return (
     <div className="py-12 sm:py-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
