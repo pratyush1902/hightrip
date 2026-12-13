@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import { Phone, Mail, MapPin, MessageSquare, Clock, ShieldCheck } from 'lucide-react';
 import { ContactForm } from '@/components/contact/ContactForm';
 import { FaqAccordion } from '@/components/contact/FaqAccordion';
-import { OFFICE_LOCATIONS } from '@/data/offices';
+import { COMPANY_INFO, OFFICE_LOCATIONS } from '@/data/offices';
 
 export const metadata: Metadata = {
   title: 'Contact Concierge & Plan a Journey',
@@ -120,8 +120,9 @@ export default function ContactPage() {
                     </div>
                   </div>
                 ))}
-                <div className="flex items-center gap-2.5 font-mono text-[11px] text-muted-stone pt-2 border-t border-obsidian-border">
-                  <span>CIN: U79120BR2026PTC087611</span>
+                <div className="flex flex-wrap items-center gap-x-4 gap-y-1 font-mono text-[11px] text-muted-stone pt-2 border-t border-obsidian-border">
+                  <span>CIN: {COMPANY_INFO.cin}</span>
+                  <span>GSTIN: {COMPANY_INFO.gstin}</span>
                 </div>
               </div>
             </div>

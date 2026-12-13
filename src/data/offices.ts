@@ -1,3 +1,11 @@
+export const COMPANY_INFO = {
+  name: 'High Trip Holidays',
+  legalName: 'High Trip Holidays Private Limited',
+  shortName: 'High Trip Holidays Pvt. Ltd.',
+  cin: 'U79120BR2026PTC087611',
+  gstin: '10AAICH9148M1ZA',
+} as const;
+
 export interface OfficeLocation {
   id: 'delhi' | 'patna';
   label: string;

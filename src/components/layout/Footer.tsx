@@ -14,7 +14,7 @@ import {
 } from 'lucide-react';
 import { BrandLogo } from '@/components/common/BrandLogo';
 import { destinations } from '@/data/destinations';
-import { OFFICE_LOCATIONS } from '@/data/offices';
+import { COMPANY_INFO, OFFICE_LOCATIONS } from '@/data/offices';
 
 export function Footer() {
   const pathname = usePathname();
@@ -61,8 +61,9 @@ export function Footer() {
             </p>
 
             <div className="pt-2 text-xs font-mono text-muted-stone space-y-1">
-              <div>High Trip Holidays Private Limited</div>
-              <div>CIN: U79120BR2026PTC087611</div>
+              <div>{COMPANY_INFO.legalName}</div>
+              <div>CIN: {COMPANY_INFO.cin}</div>
+              <div>GSTIN: {COMPANY_INFO.gstin}</div>
             </div>
 
             <div className="flex items-center gap-3 pt-2">

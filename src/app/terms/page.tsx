@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { ArrowLeft } from 'lucide-react';
+import { COMPANY_INFO } from '@/data/offices';
 
 export const metadata: Metadata = {
   title: 'Terms & Conditions of Booking',
@@ -29,7 +30,7 @@ export default function TermsPage() {
             Terms of Booking
           </h1>
           <p className="text-xs font-mono text-muted-stone">
-            High Trip Holidays Private Limited · CIN: U79120BR2026PTC087611
+            {COMPANY_INFO.legalName} · CIN: {COMPANY_INFO.cin} · GSTIN: {COMPANY_INFO.gstin}
           </p>
         </div>
 

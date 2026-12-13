@@ -5,7 +5,7 @@ import { SmoothScrollProvider } from '@/components/layout/SmoothScrollProvider';
 import { Navbar } from '@/components/layout/Navbar';
 import { Footer } from '@/components/layout/Footer';
 import { BottomActionBar } from '@/components/layout/BottomActionBar';
-import { OFFICE_LOCATIONS } from '@/data/offices';
+import { COMPANY_INFO, OFFICE_LOCATIONS } from '@/data/offices';
 
 export const viewport: Viewport = {
   width: 'device-width',
@@ -106,8 +106,9 @@ export default function RootLayout({
             __html: JSON.stringify({
               '@context': 'https://schema.org',
               '@type': 'TravelAgency',
-              name: 'High Trip Holidays',
-              legalName: 'High Trip Holidays Private Limited',
+              name: COMPANY_INFO.name,
+              legalName: COMPANY_INFO.legalName,
+              taxID: COMPANY_INFO.gstin,
               slogan: 'Travel. Explore. Experience.',
               url: 'https://hightripholidays.in/',
               telephone: '+919155566268',
