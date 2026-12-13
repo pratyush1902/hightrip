@@ -13877,13 +13877,13 @@ export const travelPackages: TravelPackage[] = [
     priceValidUntil: '09 Oct 2027',
     type: 'fixed-departure',
     style: 'Expedition & Culture',
-    heroImage: 'https://images.unsplash.com/photo-1701599346683-37a6c9d1e001?auto=format&fit=crop&w=2000&q=85',
-    cardImage: 'https://images.unsplash.com/photo-1648471745965-de18535643cc?auto=format&fit=crop&w=1200&q=80',
+    heroImage: 'https://images.unsplash.com/photo-1536295243470-d7cba4efab7b?q=80&w=1138&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D',
+    cardImage: 'https://images.unsplash.com/photo-1705450156928-3225eb6f0117?q=80&w=1074&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D',
     gallery: [
-      'https://images.unsplash.com/photo-1701599346683-37a6c9d1e001?auto=format&fit=crop&w=1200&q=80',
-      'https://images.unsplash.com/photo-1648471745965-de18535643cc?auto=format&fit=crop&w=1200&q=80',
-      'https://images.unsplash.com/photo-1685555845405-1503f76a5462?auto=format&fit=crop&w=1200&q=80',
-      'https://images.unsplash.com/photo-1653844573020-71f77a0ccb8c?auto=format&fit=crop&w=1200&q=80'
+      'https://images.unsplash.com/photo-1536295243470-d7cba4efab7b?q=80&w=1138&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D',
+      'https://images.unsplash.com/photo-1705450156928-3225eb6f0117?q=80&w=1074&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D',
+      'https://images.unsplash.com/photo-1663407978077-ca116e36abf0?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D',
+      'https://images.unsplash.com/photo-1624890240392-da0b1aa01c90?q=80&w=735&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D'
     ],
     overview: 'Conquer Ladakh’s highest passes on our 7-day Leh-to-Leh Fixed Departure Bike Trip 2027 featuring Khardung La (18,380 ft), Nubra Valley, Shyok Valley, Pangong Tso, MigLa / Umling La (19,024 ft), Hanle Observatory, Tso Moriri, Puga Valley, and Chumathang Hot Springs. Backed by 15+ years of route expertise, an in-house crew with experienced Road Captains, Royal Enfield Himalayan 411cc bikes, a backup support vehicle with medical kit, oxygen cylinder, spares & mechanic, and handpicked deluxe hotels, camps, cottages, and homestays.',
     highlights: [

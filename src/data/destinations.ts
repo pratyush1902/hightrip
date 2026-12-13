@@ -1069,13 +1069,13 @@ export const destinations: Destination[] = [
     country: 'India',
     region: 'India',
     category: 'Alpine & Highlands',
-    heroImage: 'https://images.unsplash.com/photo-1701599346683-37a6c9d1e001?auto=format&fit=crop&w=2000&q=85',
-    cardImage: 'https://images.unsplash.com/photo-1648471745965-de18535643cc?auto=format&fit=crop&w=1200&q=80',
+    heroImage: 'https://images.unsplash.com/photo-1536295243470-d7cba4efab7b?q=80&w=1138&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D',
+    cardImage: 'https://images.unsplash.com/photo-1705450156928-3225eb6f0117?q=80&w=1074&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D',
     gallery: [
-      'https://images.unsplash.com/photo-1701599346683-37a6c9d1e001?auto=format&fit=crop&w=1200&q=80',
-      'https://images.unsplash.com/photo-1648471745965-de18535643cc?auto=format&fit=crop&w=1200&q=80',
-      'https://images.unsplash.com/photo-1685555845405-1503f76a5462?auto=format&fit=crop&w=1200&q=80',
-      'https://images.unsplash.com/photo-1653844573020-71f77a0ccb8c?auto=format&fit=crop&w=1200&q=80'
+      'https://images.unsplash.com/photo-1536295243470-d7cba4efab7b?q=80&w=1138&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D',
+      'https://images.unsplash.com/photo-1705450156928-3225eb6f0117?q=80&w=1074&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D',
+      'https://images.unsplash.com/photo-1663407978077-ca116e36abf0?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D',
+      'https://images.unsplash.com/photo-1624890240392-da0b1aa01c90?q=80&w=735&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D'
     ],
     startingPriceINR: 24999,
     bestTimeToVisit: 'April to October (High-Pass & Bike Expedition Season)',
