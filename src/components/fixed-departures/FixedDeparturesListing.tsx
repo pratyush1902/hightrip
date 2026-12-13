@@ -14,9 +14,11 @@ import {
 } from 'lucide-react';
 import { travelPackages } from '@/data/packages';
 import { InquiryModal } from '@/components/common/InquiryModal';
-import { SHOW_PRICES, formatPriceDisplay } from '@/utils/pricing';
+import { shouldShowPackagePrice, formatPriceDisplay } from '@/utils/pricing';
 
 const fixedDeparturePackages = travelPackages.filter(p => p.type === 'fixed-departure');
+const showFixedDeparturePrices = shouldShowPackagePrice('fixed-departure');
+const minFixedDeparturePrice = Math.min(...fixedDeparturePackages.map(p => p.priceINR));
 
 // Legend route breakdown for each fixed departure to match exact content
 const routeMap: Record<string, string[]> = {
@@ -134,7 +136,9 @@ export function FixedDeparturesListing() {
               <span>{Object.keys(placeCounts).length - 1} destinations</span>
               <span>·</span>
               <span className="text-[#c48c58]">
-                {SHOW_PRICES ? 'starting from ₹19,999 per person' : 'Price On Request'}
+                {showFixedDeparturePrices
+                  ? `starting from ₹${minFixedDeparturePrice.toLocaleString('en-IN')} per person`
+                  : 'Price On Request'}
               </span>
             </div>
 
@@ -327,16 +331,17 @@ export function FixedDeparturesListing() {
                   <div className="pt-4 border-t border-obsidian-border/80 flex items-end justify-between">
                     <div>
                       <div className="font-mono text-[10px] uppercase tracking-wider text-muted-stone">
-                        {SHOW_PRICES ? 'Starting from' : 'Group Departure'}
+                        {showFixedDeparturePrices ? 'Starting from' : 'Group Departure'}
                       </div>
-                      <div className={`font-serif ${SHOW_PRICES ? 'text-2xl' : 'text-xl'} text-parchment font-semibold`}>
+                      <div className={`font-serif ${showFixedDeparturePrices ? 'text-2xl' : 'text-xl'} text-parchment font-semibold`}>
                         {formatPriceDisplay(holiday.priceINR, {
+                          packageType: holiday.type,
                           prefix: '',
                           suffix: holiday.hasStarMark ? '*' : '',
                         })}
                       </div>
                       <div className="font-mono text-[11px] text-muted-foreground mt-0.5">
-                        {SHOW_PRICES ? 'per person · all taxes included' : 'Inquire for published dates'}
+                        {showFixedDeparturePrices ? 'per person · all taxes included' : 'Inquire for published dates'}
                       </div>
                     </div>
 
@@ -357,7 +362,7 @@ export function FixedDeparturesListing() {
         {/* Note / Disclaimer */}
         <div className="mt-12 p-5 rounded-xl border border-obsidian-border bg-obsidian-surface/60 text-xs text-muted-foreground leading-relaxed font-sans">
           <p>
-            {SHOW_PRICES
+            {showFixedDeparturePrices
               ? 'Last published price per person. Fares, stays and taxes change; ask for today’s price.'
               : 'All group departures are offered with Price On Request based on your departure date and sharing preference.'}{' '}
             Overseas packages also carry GST and tax collected at source: see{' '}

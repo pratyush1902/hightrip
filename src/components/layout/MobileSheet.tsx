@@ -5,7 +5,7 @@ import { usePathname } from 'next/navigation';
 import { X, Phone, MessageSquare, ArrowRight } from 'lucide-react';
 import { BrandLogo } from '@/components/common/BrandLogo';
 import { destinations } from '@/data/destinations';
-import { SHOW_PRICES } from '@/utils/pricing';
+import { SHOW_PRICES, SHOW_FIXED_DEPARTURE_PRICES } from '@/utils/pricing';
 
 interface MobileSheetProps {
   isOpen: boolean;
@@ -25,7 +25,10 @@ export function MobileSheet({ isOpen, onClose, onOpenInquiry }: MobileSheetProps
       href: '/fixed-departures',
       label: 'Fixed Departures',
       number: '03',
-      desc: SHOW_PRICES ? 'Set dates, published prices with flights' : 'Set dates, bespoke quotes with flights',
+      desc:
+        SHOW_PRICES || SHOW_FIXED_DEPARTURE_PRICES
+          ? 'Set dates, published prices with flights'
+          : 'Set dates, bespoke quotes with flights',
     },
     { href: '/destinations', label: 'Destinations', number: '04', desc: 'Every place we plan' },
     { href: '/experiences', label: 'Experiences', number: '05', desc: 'Meaningful dark-tourism & quiet trails' },

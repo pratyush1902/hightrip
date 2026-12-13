@@ -16,7 +16,7 @@ import { BrandLogo } from '@/components/common/BrandLogo';
 import { destinations } from '@/data/destinations';
 import { InquiryModal } from '@/components/common/InquiryModal';
 import { MobileSheet } from '@/components/layout/MobileSheet';
-import { SHOW_PRICES, formatPriceDisplay } from '@/utils/pricing';
+import { SHOW_PRICES, SHOW_FIXED_DEPARTURE_PRICES, formatPriceDisplay } from '@/utils/pricing';
 
 export function Navbar() {
   const pathname = usePathname();
@@ -145,7 +145,7 @@ export function Navbar() {
                                 </span>
                               </div>
                               <div className="text-xs text-muted-foreground">
-                                {SHOW_PRICES
+                                {SHOW_PRICES || SHOW_FIXED_DEPARTURE_PRICES
                                   ? 'Set dates, published prices with flights'
                                   : 'Set dates, bespoke quotes with flights'}
                               </div>

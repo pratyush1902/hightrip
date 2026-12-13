@@ -3,7 +3,7 @@
 import Link from 'next/link';
 import Image from 'next/image';
 import { TravelPackage } from '@/types/travel';
-import { SHOW_PRICES, formatPriceDisplay } from '@/utils/pricing';
+import { shouldShowPackagePrice, formatPriceDisplay } from '@/utils/pricing';
 
 interface PackageCardProps {
   package: TravelPackage;
@@ -11,6 +11,7 @@ interface PackageCardProps {
 }
 
 export function PackageCard({ package: pkg, className = '' }: PackageCardProps) {
+  const showPrice = shouldShowPackagePrice(pkg.type);
   // Use custom card features or derive 4 concise standard features
   const features =
     pkg.cardFeatures && pkg.cardFeatures.length > 0
@@ -67,9 +68,10 @@ export function PackageCard({ package: pkg, className = '' }: PackageCardProps) 
 
           {/* 4. Pricing */}
           <div className="pt-0.5">
-            {SHOW_PRICES ? (
+            {showPrice ? (
               <span className="font-mono text-sm sm:text-base font-bold text-[#1c1917] tracking-wide uppercase">
                 {formatPriceDisplay(pkg.priceINR, {
+                  packageType: pkg.type,
                   prefix: 'STARTING FROM ',
                   suffix: `${pkg.hasStarMark ? '*' : ''} / PERSON`,
                 })}

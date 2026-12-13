@@ -17,7 +17,7 @@ import {
 } from 'lucide-react';
 import { destinations } from '@/data/destinations';
 import { travelPackages } from '@/data/packages';
-import { SHOW_PRICES, formatPriceDisplay } from '@/utils/pricing';
+import { shouldShowPackagePrice, formatPriceDisplay } from '@/utils/pricing';
 
 export async function generateStaticParams() {
   return (destinations || [])
@@ -238,7 +238,9 @@ export default async function DestinationDetailPage({
 
           {matchingPackages.length > 0 ? (
             <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-              {matchingPackages.map((pkg) => (
+              {matchingPackages.map((pkg) => {
+                const showPrice = shouldShowPackagePrice(pkg.type);
+                return (
                 <div
                   key={pkg.slug}
                   className="bg-obsidian-surface border border-obsidian-border rounded-2xl overflow-hidden hover:border-bronze/50 transition-all duration-300 flex flex-col justify-between group shadow-xl"
@@ -258,10 +260,11 @@ export default async function DestinationDetailPage({
                       </div>
                       <div className="absolute bottom-4 left-4 right-4 flex flex-col items-start">
                         <span className="text-[10px] font-mono uppercase tracking-wider text-stone-300 drop-shadow-sm">
-                          {SHOW_PRICES ? 'Starting from' : 'Bespoke Pricing'}
+                          {showPrice ? 'Starting from' : 'Bespoke Pricing'}
                         </span>
-                        <span className={`${SHOW_PRICES ? 'text-2xl' : 'text-xl'} font-serif font-bold text-white drop-shadow-md`}>
+                        <span className={`${showPrice ? 'text-2xl' : 'text-xl'} font-serif font-bold text-white drop-shadow-md`}>
                           {formatPriceDisplay(pkg.priceINR, {
+                            packageType: pkg.type,
                             prefix: '',
                             suffix: pkg.hasStarMark ? '*' : '',
                           })}
@@ -289,7 +292,8 @@ export default async function DestinationDetailPage({
                     </Link>
                   </div>
                 </div>
-              ))}
+                );
+              })}
             </div>
           ) : (
             <div className="bg-obsidian-surface rounded-2xl border border-obsidian-border p-8 text-center space-y-3">

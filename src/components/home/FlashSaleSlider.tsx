@@ -17,11 +17,12 @@ import {
   AlertCircle
 } from 'lucide-react';
 import { InquiryModal } from '@/components/common/InquiryModal';
-import { SHOW_PRICES, formatPriceDisplay } from '@/utils/pricing';
+import { SHOW_PRICES, SHOW_FIXED_DEPARTURE_PRICES, PackageType, shouldShowPackagePrice, formatPriceDisplay } from '@/utils/pricing';
 
 interface FlashOfferTour {
   id: string;
   slug: string;
+  packageType: PackageType;
   title: string;
   destination: string;
   airportCode: string;
@@ -43,6 +44,7 @@ const flashOffers: FlashOfferTour[] = [
   {
     id: 'fo-maldives',
     slug: 'maldives-overwater-haven',
+    packageType: 'international',
     title: 'Maldives Overwater Haven & Lagoon Drift',
     destination: 'South Malé Atoll, Maldives',
     airportCode: 'MLE',
@@ -66,6 +68,7 @@ const flashOffers: FlashOfferTour[] = [
   {
     id: 'fo-thailand',
     slug: 'thailand-fixed-departure-4n-phuket-krabi-with-flights',
+    packageType: 'fixed-departure',
     title: 'Phuket & Krabi Coastal Luxury Fixed Departure',
     destination: 'Phuket & Krabi, Thailand',
     airportCode: 'HKT',
@@ -89,6 +92,7 @@ const flashOffers: FlashOfferTour[] = [
   {
     id: 'fo-vietnam-group',
     slug: 'vietnam-group-departure-7-nights-8-days',
+    packageType: 'fixed-departure',
     title: 'Vietnam Grand Heritage & Ha Long Bay Cruise',
     destination: 'Hanoi, Ha Long & Hoi An, Vietnam',
     airportCode: 'HAN',
@@ -112,6 +116,7 @@ const flashOffers: FlashOfferTour[] = [
   {
     id: 'fo-singapore-cruise',
     slug: 'singapore-cruise-getaway-5n-fixed-departure-flights-included',
+    packageType: 'fixed-departure',
     title: 'Singapore & Genting Dream Cruise Getaway',
     destination: 'Singapore & High Seas',
     airportCode: 'SIN',
@@ -135,6 +140,7 @@ const flashOffers: FlashOfferTour[] = [
   {
     id: 'fo-amalfi',
     slug: 'amalfi-coast-renaissance-italy',
+    packageType: 'international',
     title: 'Amalfi Coast & Capri Cliffside Haven',
     destination: 'Positano, Amalfi & Capri, Italy',
     airportCode: 'NAP',
@@ -158,6 +164,7 @@ const flashOffers: FlashOfferTour[] = [
   {
     id: 'fo-spiti',
     slug: 'spiti-winter-fixed-departure-delhi',
+    packageType: 'fixed-departure',
     title: 'Spiti Valley Winter Road Trip (Delhi Fixed Departure)',
     destination: 'Spiti Valley, Himachal Pradesh',
     airportCode: 'DEL',
@@ -181,6 +188,7 @@ const flashOffers: FlashOfferTour[] = [
   {
     id: 'fo-japan-sakura',
     slug: 'japan-cherry-blossom-special-with-flights-7n',
+    packageType: 'fixed-departure',
     title: 'Japan: Cherry Blossom Special Fixed Departure',
     destination: 'Tokyo, Kyoto, Osaka & Fuji, Japan',
     airportCode: 'HND',
@@ -354,7 +362,9 @@ export function FlashSaleSlider() {
           className="flex gap-8 overflow-x-auto snap-x snap-mandatory scrollbar-none pb-8 pt-2 -mx-4 px-4 sm:mx-0 sm:px-0"
           style={{ scrollBehavior: 'smooth' }}
         >
-          {flashOffers.map((tour) => (
+          {flashOffers.map((tour) => {
+            const showPrice = shouldShowPackagePrice(tour.packageType);
+            return (
             <div
               key={tour.id}
               className="snap-start flex-none w-[88vw] sm:w-[500px] md:w-[540px] lg:w-[580px] rounded-3xl bg-[#140c0c] border border-[#2b1616] hover:border-red-500/80 transition-all duration-500 flex flex-col justify-between overflow-hidden group hover:shadow-2xl"
@@ -380,7 +390,7 @@ export function FlashSaleSlider() {
 
                     {/* Crisp Dim-to-Bright Savings Tag */}
                     <span className="dim-bright-badge px-3 py-1.5 rounded-full text-xs font-mono font-bold tracking-tight bg-red-950/85 text-red-200 border border-red-500 backdrop-blur-md">
-                      {SHOW_PRICES ? `SAVE ₹${tour.savings.toLocaleString('en-IN')}` : 'LIMITED FIXED DEPARTURE'}
+                      {showPrice ? `SAVE ₹${tour.savings.toLocaleString('en-IN')}` : 'LIMITED DEPARTURE'}
                     </span>
                   </div>
 
@@ -407,7 +417,7 @@ export function FlashSaleSlider() {
                     <span className="flex items-center gap-2">
                       <span className="beacon-pulse inline-flex h-2.5 w-2.5 rounded-full bg-red-500"></span>
                       <span>
-                        {SHOW_PRICES
+                        {showPrice
                           ? `Only ${tour.slotsLeft} slots remaining at this price`
                           : `Only ${tour.slotsLeft} slots remaining for departure`}
                       </span>
@@ -447,30 +457,33 @@ export function FlashSaleSlider() {
               <div className="p-6 sm:p-8 pt-0 border-t border-[#261414] mt-2">
                 <div className="flex items-baseline justify-between pt-5 pb-5">
                   <div>
-                    {SHOW_PRICES && (
+                    {showPrice && (
                       <span className="text-sm text-stone-400 line-through font-mono">
                         ₹{tour.originalPrice.toLocaleString('en-IN')}
                       </span>
                     )}
                     <div className="flex items-baseline gap-2">
-                      {SHOW_PRICES && (
+                      {showPrice && (
                         <span className="text-xs font-mono text-stone-400">Starting from</span>
                       )}
                       <span
                         className={`${
-                          SHOW_PRICES ? 'text-3xl sm:text-4xl' : 'text-2xl sm:text-3xl'
+                          showPrice ? 'text-3xl sm:text-4xl' : 'text-2xl sm:text-3xl'
                         } font-serif font-bold text-red-400 tracking-tight`}
                       >
-                        {formatPriceDisplay(tour.flashPrice, { prefix: '' })}
+                        {formatPriceDisplay(tour.flashPrice, {
+                          packageType: tour.packageType,
+                          prefix: '',
+                        })}
                       </span>
-                      {SHOW_PRICES && (
+                      {showPrice && (
                         <span className="text-xs font-mono text-stone-400">/ person</span>
                       )}
                     </div>
                   </div>
 
                   <span className="dim-bright-badge text-xs sm:text-sm font-mono font-bold px-3 py-1 rounded-lg bg-red-950/80 text-red-300 border border-red-500/80">
-                    {SHOW_PRICES ? `${tour.discountPercent}% OFF` : 'EXCLUSIVELY CURATED'}
+                    {showPrice ? `${tour.discountPercent}% OFF` : 'EXCLUSIVELY CURATED'}
                   </span>
                 </div>
 
@@ -494,7 +507,8 @@ export function FlashSaleSlider() {
                 </div>
               </div>
             </div>
-          ))}
+            );
+          })}
         </div>
 
         {/* Bottom Trust Guarantee Strip */}
@@ -502,7 +516,7 @@ export function FlashSaleSlider() {
           <div className="flex items-center gap-2">
             <ShieldCheck className="w-4 h-4 text-red-400" />
             <span>
-              {SHOW_PRICES
+              {SHOW_PRICES || SHOW_FIXED_DEPARTURE_PRICES
                 ? 'Guaranteed published rates · No hidden surcharges'
                 : 'Guaranteed transparent quotes · No hidden surcharges'}
             </span>

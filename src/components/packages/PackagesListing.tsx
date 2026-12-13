@@ -18,7 +18,7 @@ import { destinations } from '@/data/destinations';
 import { InquiryModal } from '@/components/common/InquiryModal';
 import { StaggerReveal } from '@/components/animation/StaggerReveal';
 import { PackageCard } from '@/components/packages/PackageCard';
-import { SHOW_PRICES } from '@/utils/pricing';
+import { SHOW_PRICES, shouldShowPackagePrice } from '@/utils/pricing';
 
 export function PackagesListing() {
   const searchParams = useSearchParams();
@@ -42,8 +42,13 @@ export function PackagesListing() {
     return destinations.filter((d) => matchingSlugs.has(d.slug));
   }, [typeFilter]);
 
+  const showPriceSort = SHOW_PRICES || (typeFilter === 'fixed-departure' && shouldShowPackagePrice('fixed-departure'));
+
   const handleTypeChange = (newType: string) => {
     setTypeFilter(newType);
+    if (!SHOW_PRICES && newType !== 'fixed-departure' && (sortBy === 'price-asc' || sortBy === 'price-desc')) {
+      setSortBy('featured');
+    }
     if (destinationFilter) {
       const matchingSlugs = new Set(
         newType === 'all'
@@ -177,7 +182,7 @@ export function PackagesListing() {
               className="w-full px-3.5 py-2.5 rounded-xl bg-obsidian border border-obsidian-border text-xs text-sand font-mono focus:outline-none focus:ring-1 focus:ring-bronze"
             >
               <option value="featured">Featured First</option>
-              {SHOW_PRICES && (
+              {showPriceSort && (
                 <>
                   <option value="price-asc">Price: Low to High</option>
                   <option value="price-desc">Price: High to Low</option>

@@ -64,7 +64,10 @@ export function RelatedPackages({ currentSlug }: RelatedPackagesProps) {
               </h4>
               <div className="pt-2 flex items-baseline justify-between text-xs font-mono">
                 <span className="text-sand font-bold">
-                  {formatPriceDisplay(pkg.priceINR, { suffix: pkg.hasStarMark ? '*' : '' })}
+                  {formatPriceDisplay(pkg.priceINR, {
+                    packageType: pkg.type,
+                    suffix: pkg.hasStarMark ? '*' : '',
+                  })}
                 </span>
                 <span className="text-bronze text-[10px] uppercase font-semibold">
                   View Journey →
