@@ -14,6 +14,7 @@ import {
 } from 'lucide-react';
 import { BrandLogo } from '@/components/common/BrandLogo';
 import { destinations } from '@/data/destinations';
+import { OFFICE_LOCATIONS } from '@/data/offices';
 
 export function Footer() {
   const pathname = usePathname();
@@ -257,10 +258,17 @@ export function Footer() {
                   sales@hightripholidays.in
                 </a>
               </div>
-              <div className="flex items-start gap-2">
-                <MapPin className="w-3.5 h-3.5 text-bronze flex-shrink-0 mt-0.5" />
-                <span>Basma Complex, Sampatchak, Patna, Bihar 800020</span>
-              </div>
+              {OFFICE_LOCATIONS.map((office) => (
+                <div key={office.id} className="flex items-start gap-2">
+                  <MapPin className="w-3.5 h-3.5 text-bronze flex-shrink-0 mt-0.5" />
+                  <span>
+                    <strong className={isDark ? 'text-[#f5efe6] font-medium' : 'text-parchment font-medium'}>
+                      {office.label}:
+                    </strong>{' '}
+                    {office.address}
+                  </span>
+                </div>
+              ))}
             </div>
           </div>
         </div>

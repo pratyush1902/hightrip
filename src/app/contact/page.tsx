@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import { Phone, Mail, MapPin, MessageSquare, Clock, ShieldCheck } from 'lucide-react';
 import { ContactForm } from '@/components/contact/ContactForm';
 import { FaqAccordion } from '@/components/contact/FaqAccordion';
+import { OFFICE_LOCATIONS } from '@/data/offices';
 
 export const metadata: Metadata = {
   title: 'Contact Concierge & Plan a Journey',
@@ -102,18 +103,23 @@ export default function ContactPage() {
             {/* Office Coordinates */}
             <div className="bg-obsidian-surface border border-obsidian-border rounded-2xl p-6 sm:p-8 space-y-4">
               <span className="font-mono text-xs uppercase tracking-widest text-bronze-light block">
-                Registered Corporate Office
+                Our Offices
               </span>
               <h3 className="font-serif text-2xl text-parchment">
                 High Trip Holidays Pvt. Ltd.
               </h3>
-              <div className="text-xs text-muted-foreground font-light space-y-2">
-                <div className="flex items-start gap-2.5">
-                  <MapPin className="w-4 h-4 text-bronze flex-shrink-0 mt-0.5" />
-                  <span>
-                    Basma Complex, Flat C-403, West Lohianagar, Sampatchak, Patna, Bihar 800020, India
-                  </span>
-                </div>
+              <div className="text-xs text-muted-foreground font-light space-y-3">
+                {OFFICE_LOCATIONS.map((office) => (
+                  <div key={office.id} className="flex items-start gap-2.5">
+                    <MapPin className="w-4 h-4 text-bronze flex-shrink-0 mt-0.5" />
+                    <div>
+                      <span className="font-mono text-[11px] uppercase tracking-wider text-parchment font-medium block mb-0.5">
+                        {office.label}
+                      </span>
+                      <span>{office.fullAddress}</span>
+                    </div>
+                  </div>
+                ))}
                 <div className="flex items-center gap-2.5 font-mono text-[11px] text-muted-stone pt-2 border-t border-obsidian-border">
                   <span>CIN: U79120BR2026PTC087611</span>
                 </div>

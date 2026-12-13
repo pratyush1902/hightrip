@@ -10,6 +10,7 @@ import {
   ArrowUpRight 
 } from 'lucide-react';
 import { SectionHeader } from '@/components/common/SectionHeader';
+import { OFFICE_LOCATIONS } from '@/data/offices';
 
 export const metadata: Metadata = {
   title: 'About Our Craft & Philosophy',
@@ -120,7 +121,11 @@ export default function AboutPage() {
             <div className="p-4 rounded-xl bg-obsidian-surface border border-obsidian-border text-xs font-mono text-muted-stone space-y-1">
               <div>High Trip Holidays Private Limited</div>
               <div>Corporate Identity Number (CIN): U79120BR2026PTC087611</div>
-              <div>Registered Office: Basma Complex, Flat C-403, Sampatchak, Patna, Bihar 800020</div>
+              {OFFICE_LOCATIONS.map((office) => (
+                <div key={office.id}>
+                  {office.label}: {office.address}
+                </div>
+              ))}
             </div>
           </div>
         </div>

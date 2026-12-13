@@ -5,6 +5,7 @@ import { SmoothScrollProvider } from '@/components/layout/SmoothScrollProvider';
 import { Navbar } from '@/components/layout/Navbar';
 import { Footer } from '@/components/layout/Footer';
 import { BottomActionBar } from '@/components/layout/BottomActionBar';
+import { OFFICE_LOCATIONS } from '@/data/offices';
 
 export const viewport: Viewport = {
   width: 'device-width',
@@ -111,14 +112,7 @@ export default function RootLayout({
               url: 'https://hightripholidays.in/',
               telephone: '+919155566268',
               email: 'sales@hightripholidays.in',
-              address: {
-                '@type': 'PostalAddress',
-                streetAddress: 'Basma Complex, Flat C-403, West Lohianagar, Sampatchak',
-                addressLocality: 'Patna',
-                addressRegion: 'Bihar',
-                postalCode: '800020',
-                addressCountry: 'IN',
-              },
+              address: OFFICE_LOCATIONS.map((office) => office.schemaAddress),
             }),
           }}
         />

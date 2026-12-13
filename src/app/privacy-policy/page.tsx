@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { ArrowLeft, ShieldCheck } from 'lucide-react';
+import { OFFICE_LOCATIONS } from '@/data/offices';
 
 export const metadata: Metadata = {
   title: 'Privacy Policy',
@@ -74,7 +75,18 @@ export default function PrivacyPolicyPage() {
               4. Contact Our Compliance Office
             </h2>
             <p>
-              For data access requests or policy queries, contact our legal desk at <a href="mailto:sales@hightripholidays.in" className="text-bronze underline">sales@hightripholidays.in</a> or by mail to Basma Complex, Flat C-403, West Lohianagar, Sampatchak, Patna, Bihar 800020.
+              For data access requests or policy queries, contact our legal desk at{' '}
+              <a href="mailto:sales@hightripholidays.in" className="text-bronze underline">
+                sales@hightripholidays.in
+              </a>{' '}
+              or by mail to our{' '}
+              {OFFICE_LOCATIONS.map((office, idx) => (
+                <span key={office.id}>
+                  {idx > 0 && ' or '}
+                  {office.label} ({office.address})
+                </span>
+              ))}
+              .
             </p>
           </section>
         </div>
