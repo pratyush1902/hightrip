@@ -14,6 +14,7 @@ import {
 } from 'lucide-react';
 import { travelPackages } from '@/data/packages';
 import { InquiryModal } from '@/components/common/InquiryModal';
+import { SHOW_PRICES, formatPriceDisplay } from '@/utils/pricing';
 
 const fixedDeparturePackages = travelPackages.filter(p => p.type === 'fixed-departure');
 
@@ -36,10 +37,11 @@ const routeMap: Record<string, string[]> = {
   'spiti-winter-fixed-departure-delhi': ['Delhi', 'Shimla', 'Chitkul', 'Tabo', 'Kaza', 'Kalpa'],
   'kashmir-winter-fixed-departure-5n': ['Srinagar', 'Gulmarg', 'Pahalgam', 'Dal Lake'],
   'meghalaya-fd-2026-2027': ['Guwahati', 'Shillong', 'Cherrapunji', 'Dawki'],
+  'ladakh-bike-trip-migla-umling-la-tso-moriri-leh-to-leh': ['Leh', 'Khardung La', 'Nubra', 'Pangong', 'Umling La', 'Hanle', 'Tso Moriri'],
 };
 
 export function FixedDeparturesListing() {
-  const [selectedPlace, setSelectedPlace] = useState<'all' | 'japan' | 'egypt' | 'vietnam' | 'thailand' | 'singapore' | 'andaman' | 'kerala' | 'spiti-valley' | 'kashmir' | 'meghalaya'>('all');
+  const [selectedPlace, setSelectedPlace] = useState<'all' | 'ladakh' | 'japan' | 'egypt' | 'vietnam' | 'thailand' | 'singapore' | 'andaman' | 'kerala' | 'spiti-valley' | 'kashmir' | 'meghalaya'>('all');
   const [selectedLength, setSelectedLength] = useState<'all' | 'short' | 'medium' | 'long'>('all');
   const [savedSlugs, setSavedSlugs] = useState<string[]>([]);
   const [toastMessage, setToastMessage] = useState<string | null>(null);
@@ -84,6 +86,7 @@ export function FixedDeparturesListing() {
       'spiti-valley': fixedDeparturePackages.filter(p => p.destinationSlug === 'spiti-valley').length,
       kashmir: fixedDeparturePackages.filter(p => p.destinationSlug === 'kashmir').length,
       meghalaya: fixedDeparturePackages.filter(p => p.destinationSlug === 'meghalaya').length,
+      ladakh: fixedDeparturePackages.filter(p => p.destinationSlug === 'ladakh').length,
     };
   }, []);
 
@@ -130,7 +133,9 @@ export function FixedDeparturesListing() {
               <span>·</span>
               <span>{Object.keys(placeCounts).length - 1} destinations</span>
               <span>·</span>
-              <span className="text-[#c48c58]">starting from ₹19,999 per person</span>
+              <span className="text-[#c48c58]">
+                {SHOW_PRICES ? 'starting from ₹19,999 per person' : 'Price On Request'}
+              </span>
             </div>
 
             {/* Action buttons */}
@@ -172,6 +177,7 @@ export function FixedDeparturesListing() {
               <div className="flex flex-wrap gap-2">
                 {[
                   { id: 'all', label: 'All', count: placeCounts.all },
+                  { id: 'ladakh', label: 'Ladakh', count: placeCounts.ladakh },
                   { id: 'meghalaya', label: 'Meghalaya', count: placeCounts.meghalaya },
                   { id: 'kashmir', label: 'Kashmir', count: placeCounts.kashmir },
                   { id: 'spiti-valley', label: 'Spiti Valley', count: placeCounts['spiti-valley'] },
@@ -321,13 +327,16 @@ export function FixedDeparturesListing() {
                   <div className="pt-4 border-t border-obsidian-border/80 flex items-end justify-between">
                     <div>
                       <div className="font-mono text-[10px] uppercase tracking-wider text-muted-stone">
-                        Starting from
+                        {SHOW_PRICES ? 'Starting from' : 'Group Departure'}
                       </div>
-                      <div className="font-serif text-2xl text-parchment font-semibold">
-                        ₹{holiday.priceINR.toLocaleString('en-IN')}{holiday.hasStarMark ? '*' : ''}
+                      <div className={`font-serif ${SHOW_PRICES ? 'text-2xl' : 'text-xl'} text-parchment font-semibold`}>
+                        {formatPriceDisplay(holiday.priceINR, {
+                          prefix: '',
+                          suffix: holiday.hasStarMark ? '*' : '',
+                        })}
                       </div>
                       <div className="font-mono text-[11px] text-muted-foreground mt-0.5">
-                        per person · all taxes included
+                        {SHOW_PRICES ? 'per person · all taxes included' : 'Inquire for published dates'}
                       </div>
                     </div>
 
@@ -348,7 +357,9 @@ export function FixedDeparturesListing() {
         {/* Note / Disclaimer */}
         <div className="mt-12 p-5 rounded-xl border border-obsidian-border bg-obsidian-surface/60 text-xs text-muted-foreground leading-relaxed font-sans">
           <p>
-            Last published price per person. Fares, stays and taxes change; ask for today’s price.{' '}
+            {SHOW_PRICES
+              ? 'Last published price per person. Fares, stays and taxes change; ask for today’s price.'
+              : 'All group departures are offered with Price On Request based on your departure date and sharing preference.'}{' '}
             Overseas packages also carry GST and tax collected at source: see{' '}
             <Link href="/terms" className="text-[#c48c58] hover:underline">visas, tax and entry rules</Link>.
           </p>

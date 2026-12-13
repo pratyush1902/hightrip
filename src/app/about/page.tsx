@@ -11,6 +11,7 @@ import {
 } from 'lucide-react';
 import { SectionHeader } from '@/components/common/SectionHeader';
 import { COMPANY_INFO, OFFICE_LOCATIONS } from '@/data/offices';
+import { SHOW_PRICES } from '@/utils/pricing';
 
 export const metadata: Metadata = {
   title: 'About Our Craft & Philosophy',
@@ -145,8 +146,10 @@ export default function AboutPage() {
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
             {[
               {
-                title: 'Every Price Carries Its Date',
-                desc: 'We never publish misleading “starting from” rates with unfulfillable conditions. Each package displays the valid date window.',
+                title: SHOW_PRICES ? 'Every Price Carries Its Date' : 'Transparent Bespoke Quotes',
+                desc: SHOW_PRICES
+                  ? 'We never publish misleading “starting from” rates with unfulfillable conditions. Each package displays the valid date window.'
+                  : 'We never publish misleading teaser rates with unfulfillable conditions. Each package is tailored with verified seasonal date windows.',
               },
               {
                 title: 'Hand-Inspected Stays',

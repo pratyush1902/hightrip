@@ -7,7 +7,7 @@ import { ItineraryTimeline } from '@/components/packages/ItineraryTimeline';
 import { InclusionsExclusions } from '@/components/packages/InclusionsExclusions';
 import { PackageInquiryCard } from '@/components/packages/PackageInquiryCard';
 import { RelatedPackages } from '@/components/packages/RelatedPackages';
-import { Check, ShieldCheck, MapPin } from 'lucide-react';
+import { Check, Calendar, Backpack, Info } from 'lucide-react';
 
 export async function generateStaticParams() {
   return (travelPackages || [])
@@ -122,6 +122,68 @@ export default async function PackageDetailPage({
               inclusions={pkg.inclusions}
               exclusions={pkg.exclusions}
             />
+
+            {/* Scheduled Fixed Departure Dates */}
+            {pkg.departureDates && pkg.departureDates.length > 0 && (
+              <div className="bg-obsidian-surface border border-obsidian-border rounded-2xl p-6 sm:p-8 space-y-4">
+                <div className="flex items-center justify-between gap-2 pb-3 border-b border-obsidian-border">
+                  <div className="flex items-center gap-2">
+                    <Calendar className="w-4 h-4 text-bronze" />
+                    <h3 className="font-serif text-xl text-parchment">
+                      Scheduled Departure Dates ({pkg.departureDates.length} Batches)
+                    </h3>
+                  </div>
+                </div>
+                <div className="flex flex-wrap gap-2">
+                  {pkg.departureDates.map((dateStr, idx) => (
+                    <span
+                      key={idx}
+                      className="px-3 py-1.5 rounded-lg bg-obsidian border border-obsidian-border text-xs font-mono text-sand"
+                    >
+                      {dateStr}
+                    </span>
+                  ))}
+                </div>
+              </div>
+            )}
+
+            {/* Things to Carry */}
+            {pkg.thingsToCarry && pkg.thingsToCarry.length > 0 && (
+              <div className="bg-obsidian-surface border border-obsidian-border rounded-2xl p-6 sm:p-8 space-y-4">
+                <div className="flex items-center gap-2 pb-3 border-b border-obsidian-border">
+                  <Backpack className="w-4 h-4 text-bronze" />
+                  <h3 className="font-serif text-xl text-parchment">Things to Carry</h3>
+                </div>
+                <ul className="space-y-2.5 text-xs sm:text-sm text-sand/90 font-light">
+                  {pkg.thingsToCarry.map((item, idx) => (
+                    <li key={idx} className="flex items-start gap-2.5">
+                      <Check className="w-4 h-4 text-bronze flex-shrink-0 mt-0.5" />
+                      <span>{item}</span>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            )}
+
+            {/* Important Notes */}
+            {pkg.notes && pkg.notes.length > 0 && (
+              <div className="bg-obsidian-surface border border-obsidian-border rounded-2xl p-6 sm:p-8 space-y-4">
+                <div className="flex items-center gap-2 pb-3 border-b border-obsidian-border">
+                  <Info className="w-4 h-4 text-bronze" />
+                  <h3 className="font-serif text-xl text-parchment">Important Notes &amp; Riding Guidelines</h3>
+                </div>
+                <ul className="space-y-2.5 text-xs sm:text-sm text-muted-foreground font-light">
+                  {pkg.notes.map((note, idx) => (
+                    <li key={idx} className="flex items-start gap-2.5">
+                      <span className="font-mono text-[11px] text-bronze font-bold mt-0.5 flex-shrink-0">
+                        {String(idx + 1).padStart(2, '0')}.
+                      </span>
+                      <span>{note}</span>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            )}
           </div>
 
           {/* Right Column: Sticky Reservation & Inquiry Card */}

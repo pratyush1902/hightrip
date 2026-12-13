@@ -4,7 +4,7 @@
  * or replaced with luxury "Price On Request" / "Curated Rates" badges.
  */
 
-export const SHOW_PRICES = true;
+export const SHOW_PRICES = false;
 
 export function formatPriceDisplay(
   priceInr?: number,

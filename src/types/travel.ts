@@ -57,6 +57,8 @@ export interface TravelPackage {
   hasStarMark?: boolean;
   cardFeatures?: string[];
   departureDates?: string[];
+  thingsToCarry?: string[];
+  notes?: string[];
 }
 
 export interface Experience {

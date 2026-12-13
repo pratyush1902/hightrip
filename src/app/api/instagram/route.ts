@@ -1,4 +1,5 @@
 import { NextResponse } from 'next/server';
+import { SHOW_PRICES } from '@/utils/pricing';
 
 export interface InstagramFeedItem {
   id: string;
@@ -28,8 +29,10 @@ const fallbackPosts: InstagramFeedItem[] = [
     videoUrl: '/videos/reels/reel-Dd0mzvApRg8.mp4',
     image: 'https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=800&q=85',
     captionTitle: 'Winter Spiti Valley',
-    captionSub: '6N/7D at ₹20,999 pp',
-    captionFull: "Discover Winter Spiti for 6N/7D only at ₹20,999 PP. India's Hidden Gem — Frozen rivers, high-altitude passes, and pristine silence.",
+    captionSub: SHOW_PRICES ? '6N/7D at ₹20,999 pp' : '6N/7D · Price On Request',
+    captionFull: SHOW_PRICES
+      ? "Discover Winter Spiti for 6N/7D only at ₹20,999 PP. India's Hidden Gem — Frozen rivers, high-altitude passes, and pristine silence."
+      : "Discover Winter Spiti for 6N/7D — Price On Request. India's Hidden Gem — Frozen rivers, high-altitude passes, and pristine silence.",
     likes: 2480,
     comments: 142,
     timestamp: 'Featured Reel',

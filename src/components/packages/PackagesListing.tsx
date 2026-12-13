@@ -95,7 +95,9 @@ export function PackagesListing() {
           <em className="italic text-bronze-light font-normal">travel packages.</em>
         </h1>
         <p className="mt-4 text-base text-muted-foreground leading-relaxed">
-          Every journey carries transparent pricing, inspected boutique accommodations, and verified dates. Browse our curated international escapes, India retreats, and group departures.
+          {SHOW_PRICES
+            ? 'Every journey carries transparent pricing, inspected boutique accommodations, and verified dates. Browse our curated international escapes, India retreats, and group departures.'
+            : 'Every journey carries bespoke pricing on request, inspected boutique accommodations, and verified dates. Browse our curated international escapes, India retreats, and group departures.'}
         </p>
       </div>
 

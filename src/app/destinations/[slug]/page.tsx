@@ -17,6 +17,7 @@ import {
 } from 'lucide-react';
 import { destinations } from '@/data/destinations';
 import { travelPackages } from '@/data/packages';
+import { SHOW_PRICES, formatPriceDisplay } from '@/utils/pricing';
 
 export async function generateStaticParams() {
   return (destinations || [])
@@ -257,10 +258,13 @@ export default async function DestinationDetailPage({
                       </div>
                       <div className="absolute bottom-4 left-4 right-4 flex flex-col items-start">
                         <span className="text-[10px] font-mono uppercase tracking-wider text-stone-300 drop-shadow-sm">
-                          Starting from
+                          {SHOW_PRICES ? 'Starting from' : 'Bespoke Pricing'}
                         </span>
-                        <span className="text-2xl font-serif font-bold text-white drop-shadow-md">
-                          ₹{pkg.priceINR.toLocaleString('en-IN')}{pkg.hasStarMark ? '*' : ''}
+                        <span className={`${SHOW_PRICES ? 'text-2xl' : 'text-xl'} font-serif font-bold text-white drop-shadow-md`}>
+                          {formatPriceDisplay(pkg.priceINR, {
+                            prefix: '',
+                            suffix: pkg.hasStarMark ? '*' : '',
+                          })}
                         </span>
                       </div>
                     </div>

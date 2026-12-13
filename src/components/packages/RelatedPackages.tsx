@@ -3,8 +3,8 @@
 import Link from 'next/link';
 import Image from 'next/image';
 import { ArrowUpRight, Clock } from 'lucide-react';
-import { TravelPackage } from '@/types/travel';
 import { travelPackages } from '@/data/packages';
+import { formatPriceDisplay } from '@/utils/pricing';
 
 interface RelatedPackagesProps {
   currentSlug: string;
@@ -64,7 +64,7 @@ export function RelatedPackages({ currentSlug }: RelatedPackagesProps) {
               </h4>
               <div className="pt-2 flex items-baseline justify-between text-xs font-mono">
                 <span className="text-sand font-bold">
-                  Starting from ₹{pkg.priceINR.toLocaleString('en-IN')}{pkg.hasStarMark ? '*' : ''}
+                  {formatPriceDisplay(pkg.priceINR, { suffix: pkg.hasStarMark ? '*' : '' })}
                 </span>
                 <span className="text-bronze text-[10px] uppercase font-semibold">
                   View Journey →

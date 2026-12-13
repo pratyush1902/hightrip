@@ -7,6 +7,7 @@ import { ArrowUpRight, Search, Globe, Compass, Sun, MapPin } from 'lucide-react'
 import { destinations } from '@/data/destinations';
 import { travelPackages } from '@/data/packages';
 import { StaggerReveal } from '@/components/animation/StaggerReveal';
+import { SHOW_PRICES, formatPriceDisplay } from '@/utils/pricing';
 
 export function DestinationsListing() {
   const [regionFilter, setRegionFilter] = useState<'all' | 'International' | 'India'>('all');
@@ -142,8 +143,12 @@ export function DestinationsListing() {
                     <h2 className="font-serif text-2xl text-parchment tracking-tight group-hover:text-bronze-light transition-colors">
                       {dest.name}
                     </h2>
-                    <span className="font-mono text-xs text-bronze-light bg-black/70 px-2 py-1 rounded border border-bronze/20">
-                      Starting from ₹{dest.startingPriceINR.toLocaleString('en-IN')}
+                    <span
+                      className={`font-mono text-xs text-bronze-light bg-black/70 ${
+                        SHOW_PRICES ? 'px-2' : 'px-2.5'
+                      } py-1 rounded border border-bronze/20`}
+                    >
+                      {formatPriceDisplay(dest.startingPriceINR)}
                     </span>
                   </div>
                   <p className="mt-1 text-xs text-sand/80 line-clamp-1 font-light">

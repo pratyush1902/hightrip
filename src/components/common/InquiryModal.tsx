@@ -18,6 +18,7 @@ import {
   Tag
 } from 'lucide-react';
 import { destinations } from '@/data/destinations';
+import { SHOW_PRICES } from '@/utils/pricing';
 
 type InquiryCategory = 'holiday' | 'flight' | 'hotel';
 
@@ -48,7 +49,9 @@ export function InquiryModal({
   const [destination, setDestination] = useState(defaultDestination);
   const [holidayDate, setHolidayDate] = useState('');
   const [travelers, setTravelers] = useState('2 Travelers (Couple / Friends)');
-  const [budget, setBudget] = useState('Comfort Luxury (₹50k - ₹1.5L / person)');
+  const [budget, setBudget] = useState(
+    SHOW_PRICES ? 'Comfort Luxury (₹50k - ₹1.5L / person)' : 'Comfort Luxury'
+  );
   const [holidayNotes, setHolidayNotes] = useState('');
 
   // 2. Flight Fields
@@ -456,10 +459,21 @@ export function InquiryModal({
                         onChange={(e) => setBudget(e.target.value)}
                         className="w-full px-3.5 py-2.5 rounded-xl bg-obsidian border border-obsidian-border text-sm text-parchment focus:outline-none focus:ring-1 focus:ring-bronze"
                       >
-                        <option value="Essential Comfort (₹30k - ₹50k / person)">Essential Comfort (₹30k - ₹50k / person)</option>
-                        <option value="Comfort Luxury (₹50k - ₹1.5L / person)">Comfort Luxury (₹50k - ₹1.5L / person)</option>
-                        <option value="Premium Luxury (₹1.5L - ₹3L / person)">Premium Luxury (₹1.5L - ₹3L / person)</option>
-                        <option value="Ultra Luxe (₹3L+ / person)">Ultra Luxe (₹3L+ / person)</option>
+                        {SHOW_PRICES ? (
+                          <>
+                            <option value="Essential Comfort (₹30k - ₹50k / person)">Essential Comfort (₹30k - ₹50k / person)</option>
+                            <option value="Comfort Luxury (₹50k - ₹1.5L / person)">Comfort Luxury (₹50k - ₹1.5L / person)</option>
+                            <option value="Premium Luxury (₹1.5L - ₹3L / person)">Premium Luxury (₹1.5L - ₹3L / person)</option>
+                            <option value="Ultra Luxe (₹3L+ / person)">Ultra Luxe (₹3L+ / person)</option>
+                          </>
+                        ) : (
+                          <>
+                            <option value="Essential Comfort">Essential Comfort</option>
+                            <option value="Comfort Luxury">Comfort Luxury</option>
+                            <option value="Premium Luxury">Premium Luxury</option>
+                            <option value="Ultra Luxe">Ultra Luxe</option>
+                          </>
+                        )}
                         <option value="Flexible / Best Value Available">Flexible / Best Value Available</option>
                       </select>
                     </div>

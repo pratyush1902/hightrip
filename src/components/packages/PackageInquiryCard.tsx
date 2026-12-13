@@ -10,6 +10,7 @@ import {
   ShieldCheck 
 } from 'lucide-react';
 import { TravelPackage } from '@/types/travel';
+import { SHOW_PRICES, formatPriceDisplay } from '@/utils/pricing';
 
 interface PackageInquiryCardProps {
   pkg: TravelPackage;
@@ -41,8 +42,8 @@ export function PackageInquiryCard({ pkg }: PackageInquiryCardProps) {
       '',
       `• *Package:* ${pkg.title}`,
       `• *Duration:* ${pkg.durationDays} Days / ${pkg.durationNights} Nights`,
-      `• *Rate:* ₹${pkg.priceINR.toLocaleString('en-IN')} / person`,
-      `• *Estimated Total:* ₹${totalPrice.toLocaleString('en-IN')} (${guests} Travelers)`,
+      `• *Rate:* ${SHOW_PRICES ? `₹${pkg.priceINR.toLocaleString('en-IN')} / person` : 'Price On Request'}`,
+      `• *${SHOW_PRICES ? 'Estimated Total' : 'Estimated Quote'}:* ${SHOW_PRICES ? `₹${totalPrice.toLocaleString('en-IN')}` : 'Bespoke Quote On Request'} (${guests} Travelers)`,
       targetDate ? `• *Estimated Travel Month/Date:* ${targetDate}` : '• *Travel Dates:* Flexible',
       '',
       `• *Traveler Name:* ${name.trim()}`,
@@ -74,16 +75,23 @@ export function PackageInquiryCard({ pkg }: PackageInquiryCardProps) {
       {/* Price Block */}
       <div className="pb-4 border-b border-obsidian-border">
         <span className="text-[11px] font-mono uppercase tracking-wider text-muted-stone block">
-          Starting from
+          {SHOW_PRICES ? 'Starting from' : 'Bespoke Pricing'}
         </span>
         <div className="flex items-baseline gap-2 mt-1">
           <span className="text-3xl font-serif font-bold text-parchment">
-            ₹{pkg.priceINR.toLocaleString('en-IN')}{pkg.hasStarMark ? '*' : ''}
+            {formatPriceDisplay(pkg.priceINR, {
+              prefix: '',
+              suffix: pkg.hasStarMark ? '*' : '',
+            })}
           </span>
-          <span className="text-xs text-muted-foreground font-mono">/ person</span>
+          {SHOW_PRICES && (
+            <span className="text-xs text-muted-foreground font-mono">/ person</span>
+          )}
         </div>
         <p className="text-[11px] font-mono text-bronze-light mt-1">
-          All local taxes included · Transparent published price
+          {SHOW_PRICES
+            ? 'All local taxes included · Transparent published price'
+            : 'Customized itineraries · Instant quote via WhatsApp'}
         </p>
       </div>
 
@@ -171,9 +179,11 @@ export function PackageInquiryCard({ pkg }: PackageInquiryCardProps) {
 
           {/* Total Price preview */}
           <div className="p-3 rounded-lg bg-obsidian border border-obsidian-border flex items-center justify-between text-xs font-mono">
-            <span className="text-muted-foreground">Estimated Total ({guests} Guests):</span>
-            <span className="text-sm font-bold text-bronze-light">
-              ₹{totalPrice.toLocaleString('en-IN')}
+            <span className="text-muted-foreground">
+              {SHOW_PRICES ? `Estimated Total (${guests} Guests):` : `Estimated Quote (${guests} Guests):`}
+            </span>
+            <span className={`${SHOW_PRICES ? 'text-sm' : 'text-xs'} font-bold text-bronze-light`}>
+              {SHOW_PRICES ? `₹${totalPrice.toLocaleString('en-IN')}` : 'Bespoke Quote On Request'}
             </span>
           </div>
 

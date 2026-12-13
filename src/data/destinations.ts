@@ -1060,5 +1060,48 @@ export const destinations: Destination[] = [
       'Shillong’s cafes and live music venues around Police Bazar offer wonderful evenings.'
     ],
     featured: true
+  },
+  {
+    slug: 'ladakh',
+    name: 'Ladakh',
+    tagline: 'High passes, turquoise lakes, and legendary Himalayan riding corridors.',
+    airportCode: 'IXL',
+    country: 'India',
+    region: 'India',
+    category: 'Alpine & Highlands',
+    heroImage: 'https://images.unsplash.com/photo-1701599346683-37a6c9d1e001?auto=format&fit=crop&w=2000&q=85',
+    cardImage: 'https://images.unsplash.com/photo-1648471745965-de18535643cc?auto=format&fit=crop&w=1200&q=80',
+    gallery: [
+      'https://images.unsplash.com/photo-1701599346683-37a6c9d1e001?auto=format&fit=crop&w=1200&q=80',
+      'https://images.unsplash.com/photo-1648471745965-de18535643cc?auto=format&fit=crop&w=1200&q=80',
+      'https://images.unsplash.com/photo-1685555845405-1503f76a5462?auto=format&fit=crop&w=1200&q=80',
+      'https://images.unsplash.com/photo-1653844573020-71f77a0ccb8c?auto=format&fit=crop&w=1200&q=80'
+    ],
+    startingPriceINR: 24999,
+    bestTimeToVisit: 'April to October (High-Pass & Bike Expedition Season)',
+    averageTemp: '2°C to 22°C',
+    visaInfo: 'Domestic Indian destination (Inner Line Permits arranged for Nubra, Pangong, Hanle, Umling La & Tso Moriri)',
+    idealDuration: '6 to 8 Nights',
+    overview: 'Perched high in the Indian Trans-Himalaya, Ladakh is the ultimate frontier for riders and mountain explorers—spanning Khardung La (18,380 ft), the white desert dunes of Nubra Valley, the shifting cobalt waters of Pangong Tso, the high-altitude starlit village of Hanle, MigLa / Umling La (19,024 ft), and pristine Tso Moriri.',
+    highlights: [
+      {
+        title: 'Khardung La & MigLa / Umling La',
+        description: 'Traverse iconic high mountain passes including Khardung La (18,380 ft) and MigLa / Umling La (19,024 ft) across Changthang.'
+      },
+      {
+        title: 'Pangong Tso & Tso Moriri Lakes',
+        description: 'Ride beside colour-shifting Himalayan saltwater lakes framed by stark peaks and remote Changpa nomadic settlements.'
+      },
+      {
+        title: 'Nubra Dunes, Hanle & Puga Geothermal Valley',
+        description: 'Explore Diskit Monastery, Hunder sand dunes, Hanle Optical Observatory skies, and the natural hot springs of Chumathang.'
+      }
+    ],
+    insiderTips: [
+      'Dedicate Day 1 in Leh (11,500 ft) entirely to rest and hydration for proper high-altitude acclimatisation.',
+      'Only postpaid SIM cards work reliably in Leh; remote stretches beyond Leh have little to no mobile coverage.',
+      'Carry thermal layers, UV sunglasses, high-SPF sunscreen, power banks, and valid driving license & ID proofs.'
+    ],
+    featured: true
   }
 ];

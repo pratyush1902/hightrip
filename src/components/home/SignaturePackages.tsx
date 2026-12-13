@@ -4,6 +4,7 @@ import { travelPackages } from '@/data/packages';
 import { SectionHeader } from '@/components/common/SectionHeader';
 import { StaggerReveal } from '@/components/animation/StaggerReveal';
 import { PackageCard } from '@/components/packages/PackageCard';
+import { SHOW_PRICES } from '@/utils/pricing';
 
 export function SignaturePackages() {
   const signatureList = travelPackages.filter((p) => p.featured).slice(0, 6);
@@ -15,7 +16,11 @@ export function SignaturePackages() {
           kicker="Curated journeys"
           title="Journeys worth"
           accent="travelling for."
-          subtitle="Handpicked holidays, thoughtfully designed with the right stays, experiences and details — all at a clear, published price."
+          subtitle={
+            SHOW_PRICES
+              ? 'Handpicked holidays, thoughtfully designed with the right stays, experiences and details — all at a clear, published price.'
+              : 'Handpicked holidays, thoughtfully designed with the right stays, experiences and details — all with bespoke pricing on request.'
+          }
           actionText={`View all ${travelPackages.length} published holidays`}
           actionHref="/packages"
         />

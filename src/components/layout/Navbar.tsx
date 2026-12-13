@@ -16,6 +16,7 @@ import { BrandLogo } from '@/components/common/BrandLogo';
 import { destinations } from '@/data/destinations';
 import { InquiryModal } from '@/components/common/InquiryModal';
 import { MobileSheet } from '@/components/layout/MobileSheet';
+import { SHOW_PRICES, formatPriceDisplay } from '@/utils/pricing';
 
 export function Navbar() {
   const pathname = usePathname();
@@ -144,7 +145,9 @@ export function Navbar() {
                                 </span>
                               </div>
                               <div className="text-xs text-muted-foreground">
-                                Set dates, published prices with flights
+                                {SHOW_PRICES
+                                  ? 'Set dates, published prices with flights'
+                                  : 'Set dates, bespoke quotes with flights'}
                               </div>
                             </Link>
                           </li>
@@ -190,7 +193,7 @@ export function Navbar() {
                                   </span>
                                 </div>
                                 <div className="text-[11px] font-mono text-bronze">
-                                  Starting from ₹{dest.startingPriceINR.toLocaleString('en-IN')}
+                                  {formatPriceDisplay(dest.startingPriceINR)}
                                 </div>
                               </div>
                             </Link>

@@ -735,7 +735,7 @@ export const travelPackages: TravelPackage[] = [
     exclusions: [
       "International airfare",
       "Domestic Airfare",
-      "Visa fee (INR 2500 per person)",
+      "Visa fee",
       "Travel insurance",
       "Meals not mentioned in the itinerary",
       "Personal expenses (shopping, tips, laundry, etc.)",
@@ -1180,7 +1180,7 @@ export const travelPackages: TravelPackage[] = [
     ],
     exclusions: [
       'International flight tickets',
-      'Indonesia Visa on Arrival (approx. 500,000 IDR / ₹2,700)',
+      'Indonesia Visa on Arrival (approx. 500,000 IDR)',
       'Bali Tourist Tax (150,000 IDR)',
       'Personal expenses, tips and optional activities',
     ],
@@ -12648,7 +12648,7 @@ export const travelPackages: TravelPackage[] = [
       'Travel insurance'
     ],
     hotelStandard: 'Hotel SR Castle (Port Blair), Haywizz Havelock Resort, Pearl Park Beach Resort & SPA (Neil)',
-    groupSize: 'Fixed Group Departure (Triple: ₹29,000* | Double: ₹31,000* | Single: ₹42,000*)',
+    groupSize: 'Fixed Group Departure · Inquire for Room Sharing Options',
     featured: true,
     cardFeatures: [
       '5N Port Blair, Havelock & Neil Island',
@@ -12779,12 +12779,12 @@ export const travelPackages: TravelPackage[] = [
       'Airfare or Train tickets to and from Cochin',
       'Entry tickets to Eravikulam National Park, Periyar boat safari, and museums',
       'Personal expenses, laundry, telephone calls, and room service',
-      'Extra kilometers beyond agreed itinerary limits (Sedan extra KM @ ₹16/km)',
+      'Extra kilometers beyond agreed itinerary limits',
       'Peak season surcharge during blackout dates (15-21 Oct, 1-18 Nov, 20 Dec - 10 Jan)',
-      '5% GST and optional vehicle upgrades (Innova upgrade available at ₹6,000 - ₹7,500)'
+      '5% GST and optional vehicle upgrades (Innova upgrade available on request)'
     ],
     hotelStandard: '3-Star Basic to 4-Star Premium (Green Cove / Amuse Vista / Winternote / Amber Dale)',
-    groupSize: 'Private FIT Tour (2 Pax: ₹21,700* | 4 Pax: ₹17,075* | 3N from ₹17,450*)',
+    groupSize: 'Private FIT Tour · Custom Group Options',
     featured: true,
     cardFeatures: [
       '3N to 6N Custom Munnar & Alleppey Circuit',
@@ -12942,7 +12942,7 @@ export const travelPackages: TravelPackage[] = [
       '5% GST'
     ],
     hotelStandard: 'Hotel Fort Queen (Cochin), Green Cove (Munnar), The Patio (Thekkady), Royal River Houseboat (Alleppey)',
-    groupSize: 'Fixed Group Departure (2 Pax: ₹21,700* | 4 Pax: ₹17,075* | Extra Bed: ₹8,800*)',
+    groupSize: 'Fixed Group Departure · Multi-sharing Available',
     featured: true,
     cardFeatures: [
       '1N Cochin, 2N Munnar, 1N Thekkady & 1N Alleppey',
@@ -13048,12 +13048,12 @@ export const travelPackages: TravelPackage[] = [
     exclusions: [
       'Airfare or Train tickets to and from Cochin',
       'Entry fees for national parks, museums, and boat rides',
-      'Sedan extra kilometers beyond 500 KM (charged at ₹16/km)',
+      'Sedan extra kilometers beyond 500 KM',
       'Peak season surcharge during blackout dates (15-21 Oct, 1-18 Nov, 20 Dec - 10 Jan)',
       '5% GST and personal expenses'
     ],
     hotelStandard: 'Green Cove / Cloud Castle Resort & Spa / Winternote / Amber Dale Luxury Resort',
-    groupSize: 'Couple / Honeymoon FIT (2 Pax: ₹17,450* CP | ₹18,450* MAP)',
+    groupSize: 'Couple / Honeymoon FIT · CP & MAP Plans Available',
     featured: true,
     cardFeatures: [
       'Complimentary Cake, Candlelight Dinner & Flowers',
@@ -13268,7 +13268,7 @@ export const travelPackages: TravelPackage[] = [
       '5% GST'
     ],
     hotelStandard: 'Mud House / Homestay / Hotel on Sharing Basis (Triple / Double)',
-    groupSize: 'Fixed Group Departure · Age 18–35 Yrs (Triple: ₹21,800* | Double: ₹23,800*)',
+    groupSize: 'Fixed Group Departure · Age 18–35 Yrs (Triple & Double Sharing Available)',
     featured: true,
     cardFeatures: [
       'Delhi-Shimla Volvo & Mountain Taxi/Tempo',
@@ -13302,7 +13302,7 @@ export const travelPackages: TravelPackage[] = [
     ],
     overview: 'Experience the magic of Paradise on Earth this winter with our Kashmir FIT Winter Packages (travel window valid from 01 Oct 2026 to 28 Feb 2027). Tailor your journey across flexible 4N/5D, 5N/6D, 6N/7D, or 7N/8D itineraries covering the Mughal gardens of Srinagar, snow-blanketed ski slopes of Gulmarg, Lidder river pine valleys of Pahalgam, and the glacier panoramas of Sonmarg. Rates include private chauffeured AC vehicle (Etios / Dzire / Similar), MAP meal plan (Breakfast & Dinner), stay in traditional cedarwood Dal Lake houseboats, and a complimentary 40-minute Shikara ride.',
     highlights: [
-      'Flexible durations: 4N/5D (from ₹16,250*), 5N/6D (from ₹18,250*), 6N/7D (from ₹22,550*), 7N/8D (from ₹25,050*)',
+      'Flexible durations: 4N/5D, 5N/6D, 6N/7D, and 7N/8D available on request',
       'Overnight stay in a heritage hand-carved cedarwood Houseboat on Dal Lake (MAP Plan)',
       'Complimentary 40-minute Shikara boat ride across Dal Lake and floating markets',
       'Gulmarg day trip: Famous ski slopes, Kongdori, and optional Apharwat Peak Gondola',
@@ -13396,14 +13396,14 @@ export const travelPackages: TravelPackage[] = [
     ],
     exclusions: [
       'Airfare to and from Srinagar',
-      'Union Taxi at Pahalgam for Betaab Valley, Aru Valley & Chandanwari (approx ₹2,800 per cab)',
-      'Gulmarg Gondola tickets (approx ₹2,000 per person for both phases) & guide fees',
+      'Union Taxi at Pahalgam for Betaab Valley, Aru Valley & Chandanwari (direct local payment)',
+      'Gulmarg Gondola tickets & guide fees',
       'Snow jeep at Tangmarg in case of heavy snowfall and road blockages',
       'Pony charges at Baisaran / Thajwas Glacier & Zero Point union taxi in Sonmarg',
       'Room heater charges (payable directly if needed), 5% GST, and personal expenses'
     ],
     hotelStandard: 'D Shamoon (Srinagar), Green Top Resort (Pahalgam), Green Park (Gulmarg), Kotroo Palace Houseboat',
-    groupSize: 'Private FIT Tour (4N from ₹16,250* | 5N from ₹18,250* | 4 Pax from ₹13,000*)',
+    groupSize: 'Private FIT Tour · Flexible Durations',
     featured: true,
     cardFeatures: [
       '4N to 7N Custom Valley & Snow Circuit',
@@ -13559,7 +13559,7 @@ export const travelPackages: TravelPackage[] = [
       'Personal expenses, room heaters, tips, and 5% GST'
     ],
     hotelStandard: '3* D Shamoon (Srinagar) + Kotroo Palace Deluxe Houseboat',
-    groupSize: 'Fixed Group Departure (2 Pax: ₹18,250* | 4 Pax: ₹14,575*)',
+    groupSize: 'Fixed Group Departure · Twin & Quad Sharing Available',
     featured: true,
     cardFeatures: [
       '5 Nights Srinagar, Gulmarg & Pahalgam',
@@ -13593,7 +13593,7 @@ export const travelPackages: TravelPackage[] = [
     ],
     overview: 'Discover the untamed beauty of Meghalaya with our customizable private FIT packages. Choose between the essential 4N/5D or extended 5N/6D itinerary exploring serene Umiam Lake, Scotland of the East (Shillong), thunderous Nohkalikai Falls and Mawsmai limestone cave in Cherrapunji, the bio-engineered Double Decker Living Root Bridge, the glass-clear waters of the Umngot River at Dawki and Shnongpdeng, and the stunning two-tier Phe Phe Waterfall. Private dedicated transport and daily breakfast included.',
     highlights: [
-      'Flexible itineraries: 4N/5D (from ₹24,950*) & 5N/6D (from ₹29,750*)',
+      'Flexible itineraries: 4N/5D & 5N/6D available on request',
       'Trek to the iconic Double Decker Living Root Bridge in Nongriat & Lyngksiar Waterfalls',
       'Boating along the crystal transparent waters of Umngot River at Dawki & Shnongpdeng',
       'Nohkalikai Falls (India’s tallest plunge), Seven Sisters Falls & Mawsmai Caves',
@@ -13683,7 +13683,7 @@ export const travelPackages: TravelPackage[] = [
       '5% GST'
     ],
     hotelStandard: 'Boutique Resorts & Hotels (Betel Nut Resort Dawki Deluxe Room, Shillong & Sohra)',
-    groupSize: 'Private FIT (2 Pax: ₹24,950* | 4 Pax: ₹21,180* | 6 Pax: ₹19,200*)',
+    groupSize: 'Private FIT · Custom Group Size',
     featured: true,
     cardFeatures: [
       '4N/5D & 5N/6D Shillong & Cherrapunji',
@@ -13856,13 +13856,241 @@ export const travelPackages: TravelPackage[] = [
       '5% GST'
     ],
     hotelStandard: 'Ramson Stay Inn (Shillong), Valley View Homestay (Cherrapunji), Marvel’s Camps (Dawki)',
-    groupSize: 'Fixed Group Departure (5N: Triple ₹19,900* | Double ₹21,900* | 6N Kaziranga from ₹25,500*)',
+    groupSize: 'Fixed Group Departure · Inquire for Room Sharing Options',
     featured: true,
     cardFeatures: [
       '5N/6D Shillong, Cherrapunji & Dawki Camping',
       'Double Decker Root Bridge Trek (Guide Included)',
       '1N Dawki Riverside Camp with Dinner Included',
       'Tempo Traveller / Ertiga & Guwahati Transfers'
+    ]
+  },
+  {
+    slug: 'ladakh-bike-trip-migla-umling-la-tso-moriri-leh-to-leh',
+    title: 'Ladakh Bike Trip — MigLa / Umling La & Tso Moriri (Leh to Leh)',
+    tagline: '7 Days / 6 Nights Leh to Leh Motorcycle Expedition via Khardung La, Nubra, Pangong, MigLa / Umling La, Hanle & Tso Moriri',
+    destinationSlug: 'ladakh',
+    destinationName: 'Ladakh',
+    durationDays: 7,
+    durationNights: 6,
+    priceINR: 24999,
+    priceValidUntil: '09 Oct 2027',
+    type: 'fixed-departure',
+    style: 'Expedition & Culture',
+    heroImage: 'https://images.unsplash.com/photo-1701599346683-37a6c9d1e001?auto=format&fit=crop&w=2000&q=85',
+    cardImage: 'https://images.unsplash.com/photo-1648471745965-de18535643cc?auto=format&fit=crop&w=1200&q=80',
+    gallery: [
+      'https://images.unsplash.com/photo-1701599346683-37a6c9d1e001?auto=format&fit=crop&w=1200&q=80',
+      'https://images.unsplash.com/photo-1648471745965-de18535643cc?auto=format&fit=crop&w=1200&q=80',
+      'https://images.unsplash.com/photo-1685555845405-1503f76a5462?auto=format&fit=crop&w=1200&q=80',
+      'https://images.unsplash.com/photo-1653844573020-71f77a0ccb8c?auto=format&fit=crop&w=1200&q=80'
+    ],
+    overview: 'Conquer Ladakh’s highest passes on our 7-day Leh-to-Leh Fixed Departure Bike Trip 2027 featuring Khardung La (18,380 ft), Nubra Valley, Shyok Valley, Pangong Tso, MigLa / Umling La (19,024 ft), Hanle Observatory, Tso Moriri, Puga Valley, and Chumathang Hot Springs. Backed by 15+ years of route expertise, an in-house crew with experienced Road Captains, Royal Enfield Himalayan 411cc bikes, a backup support vehicle with medical kit, oxygen cylinder, spares & mechanic, and handpicked deluxe hotels, camps, cottages, and homestays.',
+    highlights: [
+      '15+ Years Legacy & In-House Crew: Experienced Road Captains, backup support vehicle, mechanic, spares, medical kit & oxygen cylinder',
+      'Conquer Khardung La Pass (18,380 ft) & ride to Diskit Monastery and Hunder Sand Dunes',
+      'Extreme off-road expedition via Shyok Valley river bed & water crossings to Pangong Tso (13,900 ft)',
+      'Ride via Dungti & Koyul across Photang La & Norbu La Pass to MigLa / Umling La (19,024 ft — World’s Highest Motorable Road)',
+      'Stargazing stay in Hanle Village near the Hanle Optical Observatory',
+      'Scenic Changthang Wildlife Sanctuary ride via Punguk & Chumur to Tso Moriri Lake (15,000 ft) & Korzok Monastery',
+      'Puga Valley geothermal landscape, Chumathang Hot Springs, Mahe Bridge & Thiksey Monastery',
+      'Handpicked stays on triple sharing, Royal Enfield Himalayan 411cc (Day 2–6), riding gear & online completion certificate'
+    ],
+    departureDates: [
+      '03 Apr – 09 Apr 2027 (Sat–Fri)',
+      '10 Apr – 16 Apr 2027 (Sat–Fri)',
+      '17 Apr – 23 Apr 2027 (Sat–Fri)',
+      '24 Apr – 30 Apr 2027 (Sat–Fri)',
+      '01 May – 07 May 2027 (Sat–Fri)',
+      '08 May – 14 May 2027 (Sat–Fri)',
+      '16 May – 22 May 2027 (Sun–Sat)',
+      '23 May – 29 May 2027 (Sun–Sat)',
+      '26 May – 01 Jun 2027 (Wed–Tue)',
+      '30 May – 05 Jun 2027 (Sun–Sat)',
+      '02 Jun – 08 Jun 2027 (Wed–Tue)',
+      '05 Jun – 11 Jun 2027 (Sat–Fri)',
+      '09 Jun – 15 Jun 2027 (Wed–Tue)',
+      '12 Jun – 18 Jun 2027 (Sat–Fri)',
+      '15 Jun – 21 Jun 2027 (Tue–Mon)',
+      '19 Jun – 25 Jun 2027 (Sat–Fri)',
+      '22 Jun – 28 Jun 2027 (Tue–Mon)',
+      '25 Jun – 01 Jul 2027 (Fri–Thu)',
+      '29 Jun – 05 Jul 2027 (Tue–Mon)',
+      '02 Jul – 08 Jul 2027 (Fri–Thu)',
+      '05 Jul – 11 Jul 2027 (Mon–Sun)',
+      '09 Jul – 15 Jul 2027 (Fri–Thu)',
+      '12 Jul – 18 Jul 2027 (Mon–Sun)',
+      '15 Jul – 21 Jul 2027 (Thu–Wed)',
+      '19 Jul – 25 Jul 2027 (Mon–Sun)',
+      '22 Jul – 28 Jul 2027 (Thu–Wed)',
+      '25 Jul – 31 Jul 2027 (Sun–Sat)',
+      '01 Aug – 07 Aug 2027 (Sun–Sat)',
+      '04 Aug – 10 Aug 2027 (Wed–Tue)',
+      '11 Aug – 17 Aug 2027 (Wed–Tue)',
+      '14 Aug – 20 Aug 2027 (Sat–Fri)',
+      '21 Aug – 27 Aug 2027 (Sat–Fri)',
+      '24 Aug – 30 Aug 2027 (Tue–Mon)',
+      '31 Aug – 06 Sep 2027 (Tue–Mon)',
+      '03 Sep – 09 Sep 2027 (Fri–Thu)',
+      '10 Sep – 16 Sep 2027 (Fri–Thu)',
+      '13 Sep – 19 Sep 2027 (Mon–Sun)',
+      '20 Sep – 26 Sep 2027 (Mon–Sun)',
+      '23 Sep – 29 Sep 2027 (Thu–Wed)',
+      '30 Sep – 06 Oct 2027 (Thu–Wed)',
+      '03 Oct – 09 Oct 2027 (Sun–Sat)'
+    ],
+    itinerary: [
+      {
+        day: 1,
+        title: 'Arrival in Leh | Acclimatisation and Orientation Session',
+        location: 'Leh (11,500 ft)',
+        description: 'Welcome to Leh as Day 1 of your Ladakh Bike Trip 2027 begins. Upon arrival at Leh Airport, transfer to your hotel on your own and take complete rest for high-altitude acclimatisation at 11,500 ft. In the evening, attend a mandatory orientation and safety briefing by the High Trip Road Captain covering riding formation, hand signals, convoy discipline, AMS precautions, water-crossing techniques, and route safety rules.',
+        meals: 'Buffet Dinner Included',
+        stay: 'Pre-booked Deluxe Hotel, Leh (Triple Sharing)',
+        activities: [
+          'High-Altitude Acclimatisation at 11,500 ft',
+          'Road Captain Orientation & Convoy Briefing',
+          'Group Dinner in Leh'
+        ]
+      },
+      {
+        day: 2,
+        title: 'Leh to Nubra Valley via Khardung La Pass | Diskit Monastery & Hunder Sand Dunes',
+        location: 'Leh to Nubra Valley via Khardung La (18,380 ft)',
+        description: 'Begin riding your Royal Enfield Himalayan 411cc at 11:00 AM from Leh toward Nubra Valley, conquering Khardung La Pass at 18,380 ft—one of the world’s highest motorable passes. Pause for photos at the iconic pass boards before descending through off-road stretches and water crossings into Nubra Valley. Visit Diskit Monastery and its 32-meter Maitreya Buddha statue overlooking the valley, then ride to the white cold-desert Hunder Sand Dunes (optional Double-Hump Bactrian Camel Ride at own cost). Evening bonfire and riding stories at camp.',
+        meals: 'Buffet Breakfast & Buffet Dinner Included',
+        stay: 'Deluxe Camps, Nubra Valley (Triple Sharing)',
+        activities: [
+          'Khardung La Pass (18,380 ft)',
+          'Diskit Monastery & Maitreya Buddha Statue',
+          'Hunder Sand Dunes & Evening Bonfire'
+        ]
+      },
+      {
+        day: 3,
+        title: 'Nubra Valley to Pangong Lake via Shyok Valley',
+        location: 'Nubra Valley to Pangong Tso (13,900 ft)',
+        description: 'Set out on the ultimate off-road expedition leg through Agham and Shyok Village along remote border routes, riding across sand, boulders, and 2-ft river-bed water crossings (diverting via Wari La Pass at 17,400 ft if the Shyok route is closed). Continue through Durbuk to reach Pangong Tso Lake at 13,900 ft—the 134 km colour-changing high-altitude saltwater lake famous for 3 Idiots Point and clear starlit skies.',
+        meals: 'Buffet Breakfast & Buffet Dinner Included',
+        stay: 'Pangong Cottages (Triple Sharing)',
+        activities: [
+          'Shyok River Valley Off-Road & Water Crossings',
+          'Agham & Durbuk High-Altitude Ride',
+          'Pangong Tso Lake & Starry Night Camp'
+        ]
+      },
+      {
+        day: 4,
+        title: 'Pangong to MigLa / Umling La via Dungti & Koyul to Hanle via Norbu La Pass',
+        location: 'Pangong to Hanle via MigLa / Umling La (19,024 ft)',
+        description: 'After breakfast, ride through Chushul and Tsaga La (keep valid ID ready for sensitive border checkpoints) toward Dungti and Koyul—the last Indian villages near the border, with Inner Line Permits already arranged. Cross Photang La and Norbu La Pass to summit MigLa / Umling La Pass at 19,024 ft (World’s Highest Motorable Road; if MigLa is closed, we cover Umling La Pass), pausing briefly at the summit for 10 minutes before descending to Hanle Village. Visit Hanle Optical Observatory before a cosy local homestay night under Milky Way skies.',
+        meals: 'Buffet Breakfast & Buffet Dinner Included',
+        stay: 'Hanle Homestay (Triple Sharing)',
+        activities: [
+          'Chushul, Tsaga La, Dungti & Koyul Border Ride',
+          'MigLa / Umling La Pass (19,024 ft)',
+          'Hanle Optical Observatory Visit'
+        ]
+      },
+      {
+        day: 5,
+        title: 'Hanle to Tso Moriri via Punguk & Chumur',
+        location: 'Hanle to Tso Moriri (15,000 ft)',
+        description: 'Ride the tranquil Changthang plateau from Hanle to Tso Moriri via the hidden twin lakes of Punguk and remote Changpa nomadic settlement of Chumur Village. Traverse Changthang Wildlife Sanctuary, keeping an eye out for Kiangs (Tibetan wild ass), Himalayan marmots, and rare black-necked cranes. Reach pristine 28 km-long Tso Moriri Lake at 15,000 ft and visit Korzok Village along with the 500-year-old Korzok Monastery.',
+        meals: 'Buffet Breakfast & Buffet Dinner Included',
+        stay: 'Tso Moriri Cottage / Homestay (Triple Sharing)',
+        activities: [
+          'Punguk Twin Lakes & Chumur Village',
+          'Changthang Wildlife Sanctuary Ride',
+          'Tso Moriri Lake & 500-Year-Old Korzok Monastery'
+        ]
+      },
+      {
+        day: 6,
+        title: 'Tso Moriri to Leh via Puga Valley & Chumathang (Last Ride)',
+        location: 'Tso Moriri to Leh via Puga & Chumathang',
+        description: 'Your final riding day takes you along Changthang’s most scenic corridor back to Leh. Stop at Puga Valley, renowned for its white steaming geothermal sulphur plains, followed by Chumathang Hot Springs (40–50°C natural medicinal springs) to rest tired feet. Cross Mahe Bridge and ride past Nyoma, Thiksey Monastery, and Rancho School back to Leh by evening for bike handover, local shopping for Pashmina shawls and Ladakhi apricots, and a celebratory De-Flag & Certificate Distribution Ceremony dinner.',
+        meals: 'Buffet Breakfast & Buffet Celebration Dinner Included',
+        stay: 'Pre-booked Deluxe Hotel, Leh (Triple Sharing)',
+        activities: [
+          'Puga Valley Geothermal Plains',
+          'Chumathang Natural Hot Springs',
+          'Thiksey Monastery, De-Flag & Certificate Ceremony'
+        ]
+      },
+      {
+        day: 7,
+        title: 'Departure from Leh with Happy Memories',
+        location: 'Leh Airport (IXL)',
+        description: 'After breakfast, check out from your Leh hotel by 10:00 AM and transfer to Leh Airport on your own for your flight home—carrying unforgettable memories of Khardung La, MigLa / Umling La, Pangong Tso, Hanle, Tso Moriri, and your riding crew.',
+        meals: 'Buffet Breakfast Included',
+        stay: 'Departure',
+        activities: [
+          '10:00 AM Hotel Check-out & Airport Departure'
+        ]
+      }
+    ],
+    inclusions: [
+      'Stay in pre-booked deluxe hotels / camps / cottages / homestay on triple sharing',
+      'Elbow and knee guards, as well as a helmet',
+      'Buffet breakfast from Day 2 to Day 7 and buffet dinner from Day 1 to Day 6',
+      'Royal Enfield Himalayan 411cc motorbikes provided from the morning of Day 2 until the evening of Day 6',
+      'Bike permits and Inner Line Permits for all travellers',
+      'All necessary permits for the highest motorable passes in the world',
+      'Fuel provided according to the itinerary route',
+      'Services of an experienced Road Captain and motorbike mechanic from Day 2 to Day 6',
+      'First aid medical kit and oxygen cylinder carried with the Road Captain',
+      'Separate backup vehicle to carry luggage (limited to 1 rucksack/duffle bag up to 60 litres per traveller)',
+      'Online certificate upon successful completion of the trip'
+    ],
+    exclusions: [
+      'Personal expenses such as telephone charges, laundry, tips, and table drinks',
+      'Any type of insurance, including medical, accidental, and theft coverage',
+      'Airfare or rail fare not mentioned in the inclusions',
+      'Pick-up or drop-off services at the airport, railway station, or bus stop',
+      'Costs for any spare parts needed due to accidental damage while the motorbike is in the rider’s possession',
+      'Expenses for transferring or towing the motorbike, as well as servicing or maintenance costs if dropped on the way',
+      'Any lunches or meals not included in the package',
+      'Refundable security deposit of ₹5,000 per motorbike for accidental damages or if left behind before the trip end date',
+      'Parking, monastery, and monument entry fees during sightseeing',
+      'Costs incurred due to itinerary changes or extensions caused by natural calamities, roadblocks, vehicle breakdowns, union issues, or factors beyond control',
+      'Additional accommodation or food costs resulting from delays',
+      'Applicable GST',
+      'Any other expenses not mentioned in the inclusions'
+    ],
+    thingsToCarry: [
+      'Valid government ID proof along with a valid Driving License & bike documents (compulsory for every rider)',
+      'Layered warm clothing: thermals, woollen socks, monkey cap, fleece, heavy down jacket & personal toilet kit',
+      'High-SPF sunscreen, moisturising lip balm & UV-protected goggles / sunglasses for harsh high-altitude sun',
+      'Personal prescribed medicines plus essential mountain-sickness (AMS) medicines (mandatory)',
+      'High-capacity power banks (limited or no charging facilities at remote Pangong & Nubra stretches)',
+      'Postpaid mobile SIM card (only postpaid connections work reliably in Leh; rest of Ladakh is largely a no-network zone)'
+    ],
+    notes: [
+      'Standard check-in time is 10:00 AM; early check-in is subject to room availability.',
+      'We reserve the right to cancel or reschedule a departure batch if the minimum group strength of motorbikes is not met.',
+      'Additional expenses due to bad weather or reasons beyond the operator’s control (hotel stay, transport, meals) will be billed separately.',
+      'We are not responsible for itinerary changes caused by flight/train schedule changes, cancellations, political disturbances, or natural phenomena.',
+      'If any participant leaves the group mid-tour, no refund applies and the cost of transporting the motorbike back to the tour endpoint is payable by the rider.',
+      'Wearing a helmet and carrying a valid government ID proof & Driving License is mandatory at all times.',
+      'Guests are responsible for the safety and security of their own luggage; carry valuables in a small personal daypack.',
+      'Compensation for any damage or accident caused to another person or property during the tour is directly payable by the rider.',
+      'In case of severe weather, road blockages, snowfall, rain, or storms, the tour may operate in a Tempo Traveller instead of motorbikes.',
+      'Foreign nationals must pay separately on their own for restricted-area permits.',
+      'While a basic first aid kit and oxygen are carried, riders should carry personal medicines suited to their own needs.',
+      'The Road Captain manages group safety and convoy discipline; all riders must follow the Road Captain’s instructions.',
+      'A skilled Royal Enfield mechanic with spare parts and tools accompanies the group; spare parts used en route are chargeable.',
+      'A backup vehicle (Bolero / Camper / Xylo / Innova / Tempo Traveller) provides mechanical and medical support; any rider feeling unwell may ride in the backup vehicle.',
+      'Only one rucksack or duffle bag up to 60 litres per traveller is permitted in the backup vehicle as space is shared with tools and spares.'
+    ],
+    hotelStandard: 'Pre-booked Deluxe Hotels, Camps, Cottages & Hanle/Tso Moriri Homestays (Triple Sharing)',
+    groupSize: 'Fixed Group Departure · Royal Enfield Himalayan 411cc (Triple Sharing)',
+    featured: true,
+    cardFeatures: [
+      'Royal Enfield Himalayan 411cc (Day 2–6) & Fuel',
+      'Khardung La, MigLa / Umling La (19,024 ft) & Norbu La',
+      'Nubra Valley, Pangong Tso, Hanle & Tso Moriri',
+      'Road Captain, Mechanic, Backup Vehicle & Oxygen'
     ]
   }
 ];

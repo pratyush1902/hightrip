@@ -3,6 +3,7 @@
 import Link from 'next/link';
 import Image from 'next/image';
 import { TravelPackage } from '@/types/travel';
+import { SHOW_PRICES, formatPriceDisplay } from '@/utils/pricing';
 
 interface PackageCardProps {
   package: TravelPackage;
@@ -66,9 +67,18 @@ export function PackageCard({ package: pkg, className = '' }: PackageCardProps) 
 
           {/* 4. Pricing */}
           <div className="pt-0.5">
-            <span className="font-mono text-sm sm:text-base font-bold text-[#1c1917] tracking-wide uppercase">
-              STARTING FROM ₹{pkg.priceINR.toLocaleString('en-IN')}{pkg.hasStarMark ? '*' : ''} / PERSON
-            </span>
+            {SHOW_PRICES ? (
+              <span className="font-mono text-sm sm:text-base font-bold text-[#1c1917] tracking-wide uppercase">
+                {formatPriceDisplay(pkg.priceINR, {
+                  prefix: 'STARTING FROM ',
+                  suffix: `${pkg.hasStarMark ? '*' : ''} / PERSON`,
+                })}
+              </span>
+            ) : (
+              <span className="font-mono text-xs sm:text-sm font-bold text-[#c48c58] tracking-wide uppercase">
+                PRICE ON REQUEST
+              </span>
+            )}
           </div>
 
           {/* 5. Inclusions / Highlights (4 items) */}
